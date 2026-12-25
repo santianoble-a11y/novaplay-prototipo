@@ -1,0 +1,1067 @@
+#EXTM3U
+#EXTINF:-1,AlbKanale Music TV (Albania)
+https://albportal.net/albkanalemusic.m3u8
+#EXTINF:-1,Fieri Tv (Albania)
+https://live.fieritv.com/hls/fieritv/index.m3u8
+#EXTINF:-1,News 24 (Albania)
+https://tv.balkanweb.com/news24/livestream/playlist.m3u8
+#EXTINF:-1,Pointe TV (Antigua and Barbuda)
+https://tv.pointville.ag/hls/mystream.m3u8
+#EXTINF:-1,AlternaTV (Argentina)
+https://tv.alterna.ar/web/live.m3u8
+#EXTINF:-1,Canal 3 Arroyito (Argentina)
+https://envivo.cespalarroyito.coop/live/Canal3Arroyito.m3u8
+#EXTINF:-1,Itel TV Canal 2 (Argentina)
+https://proxystream.iteltv.com.ar/output/iteltv/playlist.m3u8
+#EXTINF:-1,Mercurio Noticias (Argentina)
+https://videostream.shockmedia.com.ar/hls/mercuriotv/mercuriotv.m3u8
+#EXTINF:-1,T5 Satelital (Argentina)
+https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8
+#EXTINF:-1,Yerkir Media (Armenia)
+http://yerkirmedia.am/yerkirmedia/live.m3u8
+#EXTINF:-1,ABC News (Australia) (Australia)
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+#EXTINF:-1,FS1 Salzburg (Austria)
+https://stream.fs1.tv/hls/webstream.m3u8
+#EXTINF:-1,ORF III (Austria)
+https://orf3.mdn.ors.at/orf/orf3/qxa/manifest.m3u8
+#EXTINF:-1,Baku.TV (Azerbaijan)
+https://rtmp.baku.tv/hls/bakutv.m3u8
+#EXTINF:-1,Show Plus TV (Azerbaijan)
+https://rtmp.showplus.tv/hls/myshow.m3u8
+#EXTINF:-1,BAM-TV (Belgium)
+https://bamlive.tv/hls/bamtv.m3u8
+#EXTINF:-1,Matele (Belgium)
+https://live.matele.be/hls/live.m3u8
+#EXTINF:-1,Benin Web TV (Benin)
+https://stream.beninwebtv.bj/2/live/stream.m3u8
+#EXTINF:-1,Daabaaru TV (Benin)
+https://tv.daabaaru.bj/hls/live.m3u8
+#EXTINF:-1,Digital Channel (Benin)
+https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8
+#EXTINF:-1,ICONE TV (Benin)
+https://lecteur.iconetv.bj/hls/live/streamafrika.m3u8
+#EXTINF:-1,CTV (Bolivia)
+https://streaming.ctvbolivia.com/app/ctv/ts:master.m3u8
+#EXTINF:-1,DT Play (Bolivia)
+https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
+#EXTINF:-1,NosTV Bonaire 2 (Bonaire)
+https://stream2.nostvbonaire.com/hls/0/stream.m3u8
+#EXTINF:-1,RTRS plus (Bosnia and Herzegovina)
+https://pluslive.rtrs.tv/plus/plus/playlist.m3u8
+#EXTINF:-1,Canal Gov (Brazil)
+https://canalgov-stream.ebc.com.br/index.m3u8
+#EXTINF:-1,Canal UOL (Brazil)
+https://video24.mais.uol.com.br/live/6146.m3u8
+#EXTINF:-1,Elemental Channel (Brazil)
+https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
+#EXTINF:-1,KpopTV Play (Brazil)
+https://live.kpoptv.top/cdn/index.m3u8
+#EXTINF:-1,TV Brasil (Brazil)
+https://tvbrasil-stream.ebc.com.br/index.m3u8
+#EXTINF:-1,TV Cultura (Brazil)
+https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
+#EXTINF:-1,TV Câmara (Brazil)
+https://stream3.camara.gov.br/tv1/manifest.m3u8
+#EXTINF:-1,TV UFOP (Brazil)
+https://app.tvufop.com.br/hls/tvufop.m3u8
+#EXTINF:-1,TVE RS (Brazil)
+https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
+#EXTINF:-1,TVLatinaSat (Brazil)
+https://www.latinasat.com.br/hls/live/stream/index.m3u8
+#EXTINF:-1,City TV (Bulgaria)
+https://tv.city.bg/play/tshls/citytv/index.m3u8
+#EXTINF:-1,TV Spravedliva Bulgariya (Bulgaria)
+https://tv.tvsb.bg/112.m3u8
+#EXTINF:-1,RTNB Divertissement (Burundi)
+https://tv2-stream.rtnb.bi/hls/master.m3u8
+#EXTINF:-1,RTNB TV (Burundi)
+https://tv1-stream.rtnb.bi/hls/master.m3u8
+#EXTINF:-1,ARDB TV (Cambodia)
+https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8
+#EXTINF:-1,EBC General Education (Cambodia)
+https://iptv.ebc.edu.kh/iptv/channel/1.m3u8
+#EXTINF:-1,EBC Lifelong Learning (Cambodia)
+https://iptv.ebc.edu.kh/iptv/channel/2.m3u8
+#EXTINF:-1,MSJ TV (Cambodia)
+https://live.msjtv.com/live/streams/playlist.m3u8
+#EXTINF:-1,Az Star TV (Canada)
+http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
+#EXTINF:-1,CityNews Calgary (Canada)
+https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
+#EXTINF:-1,CityNews Edmonton (Canada)
+https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/Video-2Mbps.m3u8
+#EXTINF:-1,CityNews Toronto (Canada)
+https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8
+#EXTINF:-1,CityNews Vancouver (Canada)
+https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8
+#EXTINF:-1,Doyel TV (Canada)
+https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8
+#EXTINF:-1,Hamdard TV (Canada)
+https://tv.hamdardtv.com/hamdard/index.m3u8
+#EXTINF:-1,Pamir TV (Canada)
+http://live.stream.cdn.pamirtv.com/ptv/d0dbe915091d400bd8ee7f27f0791303.sdp/index.m3u8
+#EXTINF:-1,Savoir media (Canada)
+https://hls.savoir.media/live/stream.m3u8
+#EXTINF:-1,LibelulaChile TV (Chile)
+https://radio.libelulachile.cl:8443/memfs/cc535559-8b6e-4149-9e93-837d8aeeb91f.m3u8
+#EXTINF:-1,Osorno TV (Chile)
+https://envivo.osornotv.cl/memfs/cb5800be-330b-40c9-8519-af788c7e29eb.m3u8
+#EXTINF:-1,Radio Suyai TV (Chile)
+https://trun.suyaitv.cl/memfs/d0835165-7fb4-4982-8336-84a7f4522908.m3u8
+#EXTINF:-1,Solo TV (Chile)
+https://sproxy.solotv.cl/hls/live/fhd.m3u8
+#EXTINF:-1,Suyai TV (Chile)
+https://trun.suyaitv.cl/memfs/1255a743-cd41-40a8-86c4-d264ee16ebf3.m3u8
+#EXTINF:-1,TV Senado (Chile)
+https://janus-tv-ply.senado.cl/playlist/playlist.m3u8
+#EXTINF:-1,U Los Lagos TV (Chile)
+http://tv.ulagos.cl/web/live.m3u8
+#EXTINF:-1,Wapp (Chile)
+https://stream.wapptv.cl/video/index.m3u8
+#EXTINF:-1,Baicheng TV (China)
+https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
+#EXTINF:-1,CCTV+ 2 (China)
+https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
+#EXTINF:-1,CGTN (China)
+https://english-livebkali.cgtn.com/live/encgtn.m3u8
+#EXTINF:-1,CGTN Arabic (China)
+https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
+#EXTINF:-1,CGTN Documentary (China)
+https://english-livebkali.cgtn.com/live/doccgtn.m3u8
+#EXTINF:-1,CGTN French (China)
+https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
+#EXTINF:-1,CGTN Russian (China)
+https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
+#EXTINF:-1,CGTN Spanish (China)
+https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
+#EXTINF:-1,Dongguan Comprehensive News Channel (China)
+https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
+#EXTINF:-1,Guangzhou TV (China)
+https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
+#EXTINF:-1,Guizhou TV (China)
+https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
+#EXTINF:-1,Hunan TV (China)
+http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1,Jiangsu Public & News Channel (China)
+https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8
+#EXTINF:-1,Nei Monggol TV (China)
+http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
+#EXTINF:-1,Nei Monggol TV 2 Mongolian Culture Channel (China)
+http://play1-qk.nmtv.cn/live/1769652109096027.m3u8
+#EXTINF:-1,Siping TV (China)
+http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
+#EXTINF:-1,Buenisima Radio TV (Colombia)
+https://canal.mediaserver.com.co/live/buenisimatv.m3u8
+#EXTINF:-1,Kalu TV (Colombia)
+https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8
+#EXTINF:-1,Momento24 (Colombia)
+https://backupmaxmedia.hvmultiplay.com/hls/stream2/momento24.m3u8
+#EXTINF:-1,Parranda Vallenata (Colombia)
+https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8
+#EXTINF:-1,Supermusica TV (Colombia)
+https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
+#EXTINF:-1,Shift TV (Croatia)
+https://hls.shift.tv/live/shifttv/playlist.m3u8
+#EXTINF:-1,Bonce TV (Curacao)
+https://seswa.bonce.tv/hls/bonceswa.m3u8
+#EXTINF:-1,Hype Radio TV (Curacao)
+https://stream.hyperadio.nl/tv/master.m3u8
+#EXTINF:-1,Sigma TV (Cyprus)
+https://sl2.sigmatv.com/hls/live.m3u8
+#EXTINF:-1,Elektrika TV (Czech Republic)
+https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8
+#EXTINF:-1,JC1 (Czech Republic)
+https://stream.jc1.cz/hls/jc1.m3u8
+#EXTINF:-1,DR1 (Denmark)
+https://drlivedr1hls.akamaized.net/hls/live/2113625/drlivedr1/master.m3u8
+#EXTINF:-1,Folketinget TV (Denmark)
+https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8
+#EXTINF:-1,Canal del Sol (Dominican Republic)
+https://stream.canaldelsol.com/sol26/live_1080.m3u8
+#EXTINF:-1,El Seis 6 (Dominican Republic)
+https://stream.elseis.do/canal6/live_1080.m3u8
+#EXTINF:-1,Gi Television (Dominican Republic)
+https://canal.gitelevisionserver.com/live/DIEEFIh506fL8huspvl0f0c2PZF3/index.m3u8
+#EXTINF:-1,Larivision TV (Dominican Republic)
+https://live.larivision.net/livelan/live.m3u8
+#EXTINF:-1,Luna TV Canal 53 (Dominican Republic)
+https://stream.lunatv.do/hls/prueba.m3u8
+#EXTINF:-1,TV Canal Sur (Dominican Republic)
+https://streamtvs.tvcanalsur.com.do/hls/stream.m3u8
+#EXTINF:-1,Sonovision (Ecuador)
+https://tv.miasonovision.ec/sonovision/index.m3u8
+#EXTINF:-1,TV Legislativa (Ecuador)
+https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8
+#EXTINF:-1,Quantum (El Salvador)
+https://cdn.kift.live/live/quantumtvla/index.m3u8
+#EXTINF:-1,SolTV (Equatorial Guinea)
+https://stream.solmediaeg.com/soltv/soltv.m3u8
+#EXTINF:-1,ETV (Estonia)
+https://sb.err.ee/live/etv.m3u8
+#EXTINF:-1,ETV 2 (Estonia)
+https://sb.err.ee/live/etv2.m3u8
+#EXTINF:-1,ETV+ (Estonia)
+https://sb.err.ee/live/etvpluss.m3u8
+#EXTINF:-1,Vantage Classic (Estonia)
+https://hls.vantagetv.ee/vclassic_stream/index.m3u8
+#EXTINF:-1,Vantage Dance (Estonia)
+https://hls.vantagetv.ee/vdance_stream/main_stream.m3u8
+#EXTINF:-1,Vantage Music (Estonia)
+https://hls.vantagetv.ee/vmusic_stream/main_stream.m3u8
+#EXTINF:-1,Vantage Rock (Estonia)
+https://hls.vantagetv.ee/vrock_stream/index.m3u8
+#EXTINF:-1,KVF Sjónvarp (Faroe Islands)
+https://w-live-edge1.kringvarp.fo/uttanlands/_definst_/smil:uttanlands.smil/playlist.m3u8
+#EXTINF:-1,Nar-TV (Finland)
+https://streaming.nartv.fi/live/ngrp:NAR_TV.stream_all/playlist.m3u8
+#EXTINF:-1,Navahang TV (Finland)
+https://hls.navahang.live/hls/stream.m3u8
+#EXTINF:-1,Nopola News (Finland)
+https://virta2.nopolanews.fi:8443/live/smil:Stream1.smil/playlist.m3u8
+#EXTINF:-1,4 Music (France)
+https://musichls.persiana.live/hls/stream.m3u8
+#EXTINF:-1,4Kurd (France)
+https://4kuhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1,Africanews English (France)
+https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
+#EXTINF:-1,Africanews Français (France)
+https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8
+#EXTINF:-1,Air Connect TV (France)
+https://tv.airconnectradio.com/live.m3u8
+#EXTINF:-1,AnimationVideoPhoto WebTV (France)
+https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
+#EXTINF:-1,Euronews Deutsch (France)
+https://cdn-euronews.akamaized.net/live/eds/euronews-de/25027/index.m3u8
+#EXTINF:-1,Euronews English (France)
+https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
+#EXTINF:-1,Euronews Español (France)
+https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
+#EXTINF:-1,Euronews Français (France)
+https://cdn-euronews.akamaized.net/live/eds/euronews-fr/25026/index.m3u8
+#EXTINF:-1,Euronews Italiano (France)
+https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/index.m3u8
+#EXTINF:-1,Euronews Magyar (France)
+https://cdn-euronews.akamaized.net/live/eds/euronews-hu/25075/index.m3u8
+#EXTINF:-1,Euronews Português (France)
+https://cdn-euronews.akamaized.net/live/eds/euronews-pt/25040/index.m3u8
+#EXTINF:-1,Euronews Russian (France)
+https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
+#EXTINF:-1,Euronews Ελληνικά (France)
+https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8
+#EXTINF:-1,France 24 Arabic (France)
+https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8
+#EXTINF:-1,France 24 English (France)
+https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
+#EXTINF:-1,France 24 Español (France)
+https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8
+#EXTINF:-1,France 24 Français (France)
+https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8
+#EXTINF:-1,Le Figaro TV Ile-de-France (France)
+https://static.lefigaro.fr/secom/tnt.m3u8
+#EXTINF:-1,TV5Monde Style (France)
+https://ott.tv5monde.com/Content/HLS/Live/channel(style1)/variant.m3u8
+#EXTINF:-1,Palitra News (Georgia)
+https://live.palitranews.ge/hls/palitratv/index.m3u8
+#EXTINF:-1,Rioni TV 2 (Georgia)
+https://video.rionitv.com/hls/live2/rioni2.m3u8
+#EXTINF:-1,DASDING 90.8 (Germany)
+https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master.m3u8
+#EXTINF:-1,DW Arabic (Germany)
+https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
+#EXTINF:-1,DW English (Germany)
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+#EXTINF:-1,DW Español (Germany)
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
+#EXTINF:-1,KiKA (Germany)
+https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
+#EXTINF:-1,NDR Fernsehen Mecklenburg-Vorpommern (Germany)
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8
+#EXTINF:-1,NDR Fernsehen Niedersachsen (Germany)
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
+#EXTINF:-1,NDR Fernsehen Schleswig-Holstein (Germany)
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8
+#EXTINF:-1,NRWision (Germany)
+https://fms.nrwision.de/live/ngrp:livestreamHD.stream/playlist.m3u8
+#EXTINF:-1,NordTV24 (Germany)
+https://live.nordtv24.eu/live_ntv24_b08e4fc321864e90/index.m3u8
+#EXTINF:-1,OK Kiel (Germany)
+https://live-cdn.oksh.de/play/hls/kieltv/index.m3u8
+#EXTINF:-1,RiC (Germany)
+https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8
+#EXTINF:-1,TV Bozsike Hamburg HD (Germany)
+https://rtmp.radiobozsike.com/hls/stream1.m3u8
+#EXTINF:-1,WDR Fernsehen (Germany)
+https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/index.m3u8
+#EXTINF:-1,YOL TV (Germany)
+https://live.yoltv.com/hls/stream.m3u8
+#EXTINF:-1,tagesschau24 (Germany)
+https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
+#EXTINF:-1,Ionian TV (Greece)
+https://stream.ioniantv.gr/ionian/live_abr/playlist.m3u8
+#EXTINF:-1,Star Channel International (Greece)
+https://livestar.siliconweb.com/starvod/star_int/star_inthd.m3u8
+#EXTINF:-1,Vouli TV (Greece)
+https://diavlos-cache.cnt.grnet.gr/parltv/webtv-1b.sdp/playlist.m3u8
+#EXTINF:-1,TMA (Guadeloupe)
+http://hls.tmacaraibes.com/live/index.m3u8
+#EXTINF:-1,MTV Guyana (Guyana)
+https://stream.mtvgy.com/mtvguyana/index.fmp4.m3u8
+#EXTINF:-1,ICN Digital (Honduras)
+https://streaming.icndigital.com/live_output/icn_live_stream_1.m3u8
+#EXTINF:-1,Imagen FM 105.1 (Honduras)
+https://streaming.imagenfm105-1.com/hls/stream.m3u8
+#EXTINF:-1,Lenca TV (Honduras)
+https://lencatelevision.com/hls/stream.m3u8
+#EXTINF:-1,Radio Ideal (Honduras)
+https://www.idealfm104-7.com/hls/0/stream.m3u8
+#EXTINF:-1,Teleceiba (Honduras)
+https://teleceiba.com/stream/tlcb720.m3u8
+#EXTINF:-1,City TV (Hungary)
+https://citytv.hu/playlist.m3u8
+#EXTINF:-1,Mora-Net TV (Hungary)
+https://stream.moranettv.hu/live/index.m3u8
+#EXTINF:-1,K100 (Iceland)
+https://k100streymi.mbl.is/beint/k100/index.m3u8
+#EXTINF:-1,Visir (Iceland)
+https://live.visir.is/hls-live/visir.smil/playlist.m3u8
+#EXTINF:-1,Aaj Tak (India)
+https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_404p/chunks.m3u8
+#EXTINF:-1,Alankar TV (India)
+https://livetv.tarangplus.in/alankar-origin/live/playlist.m3u8
+#EXTINF:-1,Chardikla Time TV (India)
+https://chardiklatimetv.akamaized.net/chardiklatimetv/master.m3u8
+#EXTINF:-1,Guarantee News (India)
+https://guaranteenews.in:8443/live/gnews/index.m3u8
+#EXTINF:-1,IBC 24 (India)
+https://ott-prasar.ibc24.in/livestream.m3u8
+#EXTINF:-1,India TV (India)
+https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index.m3u8
+#EXTINF:-1,India Today (India)
+https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
+#EXTINF:-1,KCL TV (India)
+https://kcltv.livebox.co.in/kclhls/live.m3u8
+#EXTINF:-1,NDTV 24x7 (India)
+https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
+#EXTINF:-1,NDTV Profit (India)
+https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/master_1.m3u8
+#EXTINF:-1,Oli TV (India)
+https://hlslive.olidigital.in/olitv/olitv/index.m3u8
+#EXTINF:-1,Prag News (India)
+https://hls.pragnews.com/master.m3u8
+#EXTINF:-1,Sansad TV 1 (India)
+https://playhls.media.nic.in/hls/live/lstv/lstv.m3u8
+#EXTINF:-1,Sansad TV 2 (India)
+https://playhls.media.nic.in/hls/live/rstv/rstv.m3u8
+#EXTINF:-1,Tarang Music (India)
+https://livetv.tarangplus.in/tarangmusic-origin/live/playlist.m3u8
+#EXTINF:-1,Tarang TV (India)
+https://livetv.tarangplus.in/tarangtv-origin/live/playlist.m3u8
+#EXTINF:-1,Thendral TV (India)
+https://hls.thendraltv.in/thendraltv_1210b43d/index.m3u8
+#EXTINF:-1,Wayanad Vision (India)
+https://online.wayanadvision.in/hls/wayanadvision.m3u8
+#EXTINF:-1,ZB Cartoon (India)
+https://server.zillarbarta.com/zbcatun/video.m3u8
+#EXTINF:-1,ZB Cinema (India)
+https://server.zillarbarta.com/ZBCINEMA/index.m3u8
+#EXTINF:-1,ZB Music (India)
+https://server.zillarbarta.com/zbmusic/index.m3u8
+#EXTINF:-1,ZillarBarta News (India)
+https://server.zillarbarta.com/zillarbarta/index.m3u8
+#EXTINF:-1,Dens Food Channel (Indonesia)
+https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
+#EXTINF:-1,Salira TV (Indonesia)
+https://live.salira.tv/p/3870/hybrid/play.m3u8
+#EXTINF:-1,TVRI Nasional (Indonesia)
+https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8
+#EXTINF:-1,TVRI World (Indonesia)
+https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
+#EXTINF:-1,247 Box TV (Iran)
+https://hls.247box.live/hls/stream.m3u8
+#EXTINF:-1,AVA Family (Iran)
+https://familyhls.avatv.live/hls/stream.m3u8
+#EXTINF:-1,AVA Series (Iran)
+https://avaserieshls.wns.live/hls/stream.m3u8
+#EXTINF:-1,FX 2 (Iran)
+https://toonixhls.wns.live/hls/stream.m3u8
+#EXTINF:-1,Meta Film TV (Iran)
+https://metafilmhls.wns.live/hls/stream.m3u8
+#EXTINF:-1,OXIR TV (Iran)
+https://hls.oxir.live/hls/stream.m3u8
+#EXTINF:-1,Alawla TV (Iraq)
+https://live.alawla.tv/hls/stream.m3u8
+#EXTINF:-1,Channel8 (Iraq)
+https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
+#EXTINF:-1,Rudaw TV (Iraq)
+https://live.rudaw.net/hls/rudaw-tv/master.m3u8
+#EXTINF:-1,Samarra TV (Iraq)
+https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8
+#EXTINF:-1,Shams TV (Iraq)
+https://stream.shams.tv/hls/stream.m3u8
+#EXTINF:-1,Patefona TV (Israel)
+https://tv.patefona.com/tv/live.m3u8
+#EXTINF:-1,Peer TV Alto Adige (Italy)
+https://iptv.peer.biz/live/peertv-it.m3u8
+#EXTINF:-1,Peer TV South Tyrol (Italy)
+https://iptv.peer.biz/live/peertv-en.m3u8
+#EXTINF:-1,Peer TV Sudtirol (Italy)
+https://iptv.peer.biz/live/peertv.m3u8
+#EXTINF:-1,Radio Italia TV (Italy)
+https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
+#EXTINF:-1,Rai News 24 (Italy)
+https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
+#EXTINF:-1,Senato TV (Italy)
+https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8
+#EXTINF:-1,TR Sport (Italy)
+https://livetr.teleromagna.it/mia/live/playlist.m3u8
+#EXTINF:-1,TeleMia (Italy)
+https://playerssl.telemia.tv/fileadmin/hls/TelemiaHD/telemia85_mediachunks.m3u8
+#EXTINF:-1,TeleMia Extra (Italy)
+https://playerssl.telemia.tv/fileadmin/hls/TelemiaExtra/telemiaextra_mediachunks.m3u8
+#EXTINF:-1,Teleromagna (Italy)
+https://livetr.teleromagna.it/teleromagna/live/playlist.m3u8
+#EXTINF:-1,UniNettuno University TV (Italy)
+https://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8
+#EXTINF:-1,7 Info (Ivory Coast)
+https://stream.7info.net/live/7info/index.m3u8
+#EXTINF:-1,NHK World-Japan (Japan)
+https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1,Ulytau (Kazakhstan)
+https://ulytau.tv/hls/master.m3u8
+#EXTINF:-1,Kameme TV (Kenya)
+https://kamemetv.co.ke/hls/ktv.m3u8
+#EXTINF:-1,PPP TV (Kenya)
+https://video.pppfan.com/hls/master.m3u8
+#EXTINF:-1,Balastan (Kyrgyzstan)
+https://stream.utrk.kg/tv/balastan/playlist.m3u8
+#EXTINF:-1,Madaniyat (Kyrgyzstan)
+https://stream.utrk.kg/tv/madanyat/playlist.m3u8
+#EXTINF:-1,UTRK (Kyrgyzstan)
+https://stream.utrk.kg/tv/utrk2026/playlist.m3u8
+#EXTINF:-1,Palestine Al Yawm (Lebanon)
+https://live.paltodaytv.com/paltv/live/playlist_sfm4s.m3u8
+#EXTINF:-1,LRT Klasika (Lithuania)
+https://stream-live.lrt.lt/klasika/master.m3u8
+#EXTINF:-1,LRT Lituanica (Lithuania)
+https://stream-live.lrt.lt/lituanica/master.m3u8
+#EXTINF:-1,LRT Opus (Lithuania)
+https://stream-live.lrt.lt/opus/master.m3u8
+#EXTINF:-1,LRT Radijas (Lithuania)
+https://stream-live.lrt.lt/radijas/master.m3u8
+#EXTINF:-1,Luxembourg Global Radio TV (Luxembourg)
+https://stream.globalradio.lu/lgr/index.m3u8
+#EXTINF:-1,RTL Gold (Luxembourg)
+https://stream.rtl.lu/data/live/tele/rtlgold/playlist.m3u8
+#EXTINF:-1,Today Radio (Luxembourg)
+https://stream.rtl.lu/data/live/tele/rtltodayradio/playlist.m3u8
+#EXTINF:-1,Maah TV (Malaysia)
+https://hls.maahtv.live/hls/stream.m3u8
+#EXTINF:-1,Zitata TV (Martinique)
+https://live.zitata.tv/direct-hls/playlist.m3u8
+#EXTINF:-1,Canal Once (Mexico)
+https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
+#EXTINF:-1,Agro TV Moldova (Moldova)
+https://live.agrotv.md/hls/agrotv/index.m3u8
+#EXTINF:-1,Busuioc TV (Moldova)
+https://live.busuioctv.md/hls/busuioctv/index.m3u8
+#EXTINF:-1,Moldova 1 (Moldova)
+https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5cac7ca/master.m3u8
+#EXTINF:-1,Moldova 2 (Moldova)
+https://v0.trm.md/static/streaming-playlists/hls/d5fafab0-9c37-4746-9e7a-b2d6c0427015/master.m3u8
+#EXTINF:-1,Moldova TV (Moldova)
+https://moldovatv.ro/live-tv/live.m3u8
+#EXTINF:-1,Privesc.Eu TV (Moldova)
+https://cachestar.privesc.eu/liniar/moldova/playlist.m3u8
+#EXTINF:-1,TVR Moldova (Moldova)
+https://tvr-moldova.lg.mncdn.com/tvrmoldova/smil:tvrmoldova.smil/chunklist.m3u8
+#EXTINF:-1,Tezaur TV (Moldova)
+https://tezaurtv.md/stream/index.m3u8
+#EXTINF:-1,UNU TV (Moldova)
+https://live.unutv.md/hls/unutv/index.m3u8
+#EXTINF:-1,Vocea Basarabiei TV (Moldova)
+https://media.voceabasarabiei.md/vocea/bitrate_1080p.m3u8
+#EXTINF:-1,Monaco Info (Monaco)
+https://webtv.monacoinfo.com/live/prod/index.m3u8
+#EXTINF:-1,MNB (Mongolia)
+https://live.mnb.mn/hls/mnb.stream.m3u8
+#EXTINF:-1,MNB Mongoliin Medee (Mongolia)
+https://live.mnb.mn/hls/mn2.stream.m3u8
+#EXTINF:-1,MNB Sport (Mongolia)
+https://live.mnb.mn/hls/mnb_sport.stream.m3u8
+#EXTINF:-1,MNB World (Mongolia)
+https://live.mnb.mn/hls/mnb_world.stream.m3u8
+#EXTINF:-1,TVCG MNE (Montenegro)
+https://rtcg-live-open.morescreens.com/RTCG_1_004/playlist.m3u8
+#EXTINF:-1,TVM (Mozambique)
+https://stream.tvm.co.mz/hls/tvm/playlist.m3u8
+#EXTINF:-1,TVM Internacional (Mozambique)
+https://stream.tvm.co.mz/hls/tvmi/playlist.m3u8
+#EXTINF:-1,DVB TV (Myanmar)
+https://live-stream.dvb.no/hls/stream_src/index.m3u8
+#EXTINF:-1,A1 TV (Netherlands)
+https://stream.a1mediagroep.nl/hls/a1tv.m3u8
+#EXTINF:-1,BEATTV (Netherlands)
+https://tv.beatfm.nl/live.m3u8
+#EXTINF:-1,Jin TV (Netherlands)
+https://live.jintv.org/medialive/jintv.m3u8
+#EXTINF:-1,RTV Drenthe (Netherlands)
+https://cdn.rtvdrenthe.nl/live/rtvdrenthe/tv/index.m3u8
+#EXTINF:-1,RTV Noord (Netherlands)
+https://media.rtvnoord.nl/live/rtvnoord/tv/playlist.m3u8
+#EXTINF:-1,Radio 350 (Netherlands)
+https://stream.radio350.nl/hls/radio350.m3u8
+#EXTINF:-1,RadioNL TV (Netherlands)
+https://stream.radionl.tv/radionltv/radionltv/playlist.m3u8
+#EXTINF:-1,TV Rain (Netherlands)
+https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
+#EXTINF:-1,Wairarapa TV (New Zealand)
+https://stream.wairarapatv.co.nz/Broadband_High/playlist.m3u8
+#EXTINF:-1,Fortis TV (Nigeria)
+https://stream.fortistv.com/hls/fortis-news/index.m3u8
+#EXTINF:-1,Galaxy TV (Nigeria)
+https://www.galaxytvonline.com/hls/flip/master.m3u8
+#EXTINF:-1,News Central (Nigeria)
+https://wf.newscentral.ng:8443/hls/stream.m3u8
+#EXTINF:-1,Kanal 8 (North Macedonia)
+https://tv.kanal8.mk/live/kanal8.m3u8
+#EXTINF:-1,Nasa TV (North Macedonia)
+https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
+#EXTINF:-1,TopEstrada TV (North Macedonia)
+http://live.topestrada.com/live/topestrada/playlist.m3u8
+#EXTINF:-1,Dunya News (Pakistan)
+https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
+#EXTINF:-1,Al Najah News (Palestine)
+https://streaming.najah.edu:8443/hls/AlNajah.m3u8
+#EXTINF:-1,Paraguay TV (Paraguay)
+https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8
+#EXTINF:-1,America Internacional (Peru)
+https://api-ott.americatv.com.pe/loggingmediaurlpassthrough/a.m3u8?ads.gdpr=0&ap=1&app_name=Whale+TV%2B&app_store=Browser&brand_name=&cb=&content_categories=IAB19-29%2CIAB12&content_custom_1_param=OTTera&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&content_episode=&content_genre=News&content_id=&content_livestream=1&content_producer_name=OTTera_AmericaTV_AmericaTelevision&content_season=&content_series=&content_title=&coppa=0&device_make=&device_model=&did=&dnt=&dur=&gdpr=1&gdpr_consent=&h=&ic=IAB1&id=10&ip=&language=&lmt=&max_dur=30&min_dur=5&mute=0&partner=whaletv&placement=1&rating=12%2B&skip=0&tag_id=139913&tv_language=&tv_model=&tv_vendor=&ua=&url=&us_privacy=1YNN&version=12&w=&wtv_channel_id=0470
+#EXTINF:-1,ECO Television (Peru)
+https://stream.ecoperu.tv/ECOTV/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Huacho Peru TV (Peru)
+https://tv.huachotv.com/stream.m3u8
+#EXTINF:-1,La Tremenda TV (Peru)
+https://iptv.latremenda.pe/LaTremendaTv/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Milenial TV (Peru)
+https://www.milenial.news/salida/milenial.m3u8
+#EXTINF:-1,ONDA DIGITAL (Peru)
+https://tv.ondadigital.pe/ondadigital/index.m3u8
+#EXTINF:-1,Trivu (Peru)
+https://stream2.trivutv.com/memfs/1bc8358a-665e-4bc1-a580-e4fcb54b5103.m3u8
+#EXTINF:-1,ATM Rozrywka (Poland)
+https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8
+#EXTINF:-1,Bialogardzka Telewizja Kablowa (Poland)
+https://bsmbialogard.pl/live/index.m3u8
+#EXTINF:-1,Euronews (Poland)
+https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
+#EXTINF:-1,Radiowa Czworka (Poland)
+https://stream14.polskieradio.pl/pr4_video/video_pr4.stream/playlist.m3u8
+#EXTINF:-1,TVK SMNT (Poland)
+https://tvk.smnt.pl/memfs/cf3a66ef-133a-4579-86da-5995ab23ae2a.m3u8
+#EXTINF:-1,TVK Stella (Poland)
+https://stream.tvkstella.pl/stella/stella.m3u8
+#EXTINF:-1,Telewizja Imperium (Poland)
+https://str10.imperiummedia.pl/TVIMPERIUM/index.m3u8
+#EXTINF:-1,Al Jazeera Arabic (Qatar)
+https://live-hls-web-aja.getaj.net/AJA/index.m3u8
+#EXTINF:-1,Al Jazeera English (Qatar)
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1,Al Jazeera Mubasher (Qatar)
+https://live-hls-web-ajm.getaj.net/AJM/index.m3u8
+#EXTINF:-1,Qatar Television (Qatar)
+https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8
+#EXTINF:-1,Qatar Television 2 (Qatar)
+https://qatartv.akamaized.net/hls/live/20000611/qtv2/master.m3u8
+#EXTINF:-1,Qatar Television The Holy Quran (Qatar)
+https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master1080p.m3u8
+#EXTINF:-1,Atomic Academy TV (Romania)
+https://atomic.streamnet.ro/academia.m3u8
+#EXTINF:-1,Atomic TV (Romania)
+https://atomic.streamnet.ro/atomictv.m3u8
+#EXTINF:-1,Banat TV (Romania)
+https://www.btv.ro/hls/banat-tv.m3u8
+#EXTINF:-1,Dotto TV (Romania)
+https://live.dottotv.ro/index.m3u8
+#EXTINF:-1,EMI TV (Romania)
+https://astra.emitv.ro/hls/emi/index.m3u8
+#EXTINF:-1,Hunedoara 1 (Romania)
+https://netstreaming.eu/hd1.m3u8
+#EXTINF:-1,Impact TV Dance (Romania)
+https://online.tvimpact.live/hls/dancetv.m3u8
+#EXTINF:-1,Impact TV Manele (Romania)
+https://online.tvimpact.live/hls/impact_tv.m3u8
+#EXTINF:-1,Intermedia TV (Romania)
+https://live.intermediatv.ro/ram/playlist.m3u8
+#EXTINF:-1,Nasul TV (Romania)
+https://live.nasul.tv/live/stream.m3u8
+#EXTINF:-1,Realitatea Plus (Romania)
+https://stream.realitatea.net/realitatea/plus_md/ts:playlist.m3u8
+#EXTINF:-1,Sens TV (Romania)
+https://live.senstv.ro/live/senstv_1080p/chunklist.m3u8
+#EXTINF:-1,TVR 1 (Romania)
+https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8
+#EXTINF:-1,TVR 2 (Romania)
+https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8
+#EXTINF:-1,TVR 3 (Romania)
+https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8
+#EXTINF:-1,TVR Cluj (Romania)
+https://tvr-cluj.lg.mncdn.com/tvrcluj/smil:tvrcluj.smil/playlist.m3u8
+#EXTINF:-1,TVR Craiova (Romania)
+https://tvr-craiova.lg.mncdn.com/tvrcraiova/smil:tvrcraiova.smil/playlist.m3u8
+#EXTINF:-1,TVR Info (Romania)
+https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/playlist.m3u8
+#EXTINF:-1,TVR International (Romania)
+https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8
+#EXTINF:-1,TVR Timișoara (Romania)
+https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/playlist.m3u8
+#EXTINF:-1,TVR Târgu-Mureș (Romania)
+https://tvr-tgmures.lg.mncdn.com/tvrtgmures/smil:tvrtgmures.smil/playlist.m3u8
+#EXTINF:-1,Tele7ABC HD (Romania)
+https://live.tele7abc.ro/hls/stream/index.m3u8
+#EXTINF:-1,Tele7music (Romania)
+https://live.tele7music.ro/hls/stream/index.m3u8
+#EXTINF:-1,Tequila Music TV (Romania)
+https://stream.tequilamusic.net/hls/tequila_tv.m3u8
+#EXTINF:-1,86 (Russia)
+https://sitv.ru/hls/s86.m3u8
+#EXTINF:-1,ANTENNA 2000s Movies (Russia)
+https://live.antenna-tv.com/2000s/index.m3u8
+#EXTINF:-1,ANTENNA 70s Movies (Russia)
+https://live.antenna-tv.com/70s/index.m3u8
+#EXTINF:-1,ANTENNA 80s Movies (Russia)
+https://live.antenna-tv.com/80s/index.m3u8
+#EXTINF:-1,ANTENNA Action Comedy (Russia)
+https://live.antenna-tv.com/komedii-boeviki/index.m3u8
+#EXTINF:-1,ANTENNA Adventure (Russia)
+https://live.antenna-tv.com/priklyucheniya/index.m3u8
+#EXTINF:-1,ANTENNA Amoral (Russia)
+https://live.antenna-tv.com/amoral/index.m3u8
+#EXTINF:-1,ANTENNA Anime (Russia)
+https://live.antenna-tv.com/anime/index.m3u8
+#EXTINF:-1,ANTENNA Cartoons (Russia)
+https://live.antenna-tv.com/multfilmy/index.m3u8
+#EXTINF:-1,ANTENNA China & Hong Kong (Russia)
+https://live.antenna-tv.com/kitay/index.m3u8
+#EXTINF:-1,ANTENNA Comedy (Russia)
+https://live.antenna-tv.com/komedii/index.m3u8
+#EXTINF:-1,ANTENNA Crime (Russia)
+https://live.antenna-tv.com/kriminal-film/index.m3u8
+#EXTINF:-1,ANTENNA Detective (Russia)
+https://live.antenna-tv.com/detektivy/index.m3u8
+#EXTINF:-1,ANTENNA Disaster Movies (Russia)
+https://live.antenna-tv.com/katastrofy/index.m3u8
+#EXTINF:-1,ANTENNA Epics & Legends (Russia)
+https://live.antenna-tv.com/epos/index.m3u8
+#EXTINF:-1,ANTENNA Family (Russia)
+https://live.antenna-tv.com/dlya-semi/index.m3u8
+#EXTINF:-1,ANTENNA Fantasy (Russia)
+https://live.antenna-tv.com/fentezi/index.m3u8
+#EXTINF:-1,ANTENNA German Cinema (Russia)
+https://live.antenna-tv.com/nemeckoe/index.m3u8
+#EXTINF:-1,ANTENNA History Movies (Russia)
+https://live.antenna-tv.com/istoriya/index.m3u8
+#EXTINF:-1,ANTENNA Hollywood Classics (Russia)
+https://live.antenna-tv.com/gollivud-klassika/index.m3u8
+#EXTINF:-1,ANTENNA Horror (Russia)
+https://live.antenna-tv.com/uzhasy/index.m3u8
+#EXTINF:-1,ANTENNA Horror Comedy (Russia)
+https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
+#EXTINF:-1,ANTENNA Kids (Russia)
+https://live.antenna-tv.com/detskoe/index.m3u8
+#EXTINF:-1,ANTENNA Mafia & Gangsters (Russia)
+https://live.antenna-tv.com/mafiya/index.m3u8
+#EXTINF:-1,ANTENNA Martial Arts (Russia)
+https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
+#EXTINF:-1,ANTENNA Monsters & Zombies (Russia)
+https://live.antenna-tv.com/monstry/index.m3u8
+#EXTINF:-1,ANTENNA New Releases (Russia)
+https://live.antenna-tv.com/novinki/index.m3u8
+#EXTINF:-1,ANTENNA Noir (Russia)
+https://live.antenna-tv.com/noir/index.m3u8
+#EXTINF:-1,ANTENNA War (Russia)
+https://live.antenna-tv.com/voennye/index.m3u8
+#EXTINF:-1,ANTENNA Westerns (Russia)
+https://live.antenna-tv.com/vesterny/index.m3u8
+#EXTINF:-1,Astrahan.Ru Sport (Russia)
+https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
+#EXTINF:-1,Astrahan.Ru TV (Russia)
+https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8
+#EXTINF:-1,DanceHits80 (Russia)
+http://dancehits80.denvs.ru:8080/index.m3u8
+#EXTINF:-1,Govorit Moskva (Russia)
+https://video.govoritmoskva.ru/rufm/index.m3u8
+#EXTINF:-1,Istoki (Russia)
+https://istoki.tv/live/stream1/playlist.m3u8
+#EXTINF:-1,Nano (Russia)
+http://s1.tv-nano.com/Nano_rec/index.m3u8
+#EXTINF:-1,RBK-TV (Russia)
+https://online-video.rbc.ru/spb/rbctv_spb.m3u8
+#EXTINF:-1,Samara-GIS (Russia)
+https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Shchyolkovskoe TV (Russia)
+http://stream0.tv41.ru/live.m3u8
+#EXTINF:-1,TV PRO (Russia)
+http://rtmp.tvpro-online.ru/hls/ch1.m3u8
+#EXTINF:-1,Univer TV (Russia)
+https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
+#EXTINF:-1,TV1 (Rwanda)
+https://live.tv1.rw/index.m3u8
+#EXTINF:-1,3.16 Channel (Saudi Arabia)
+https://316hls.wns.live/hls/stream.m3u8
+#EXTINF:-1,Asharq News (Saudi Arabia)
+https://live-news.asharq.com/asharq.m3u8
+#EXTINF:-1,Novosadska TV (Serbia)
+https://live.novosadska.tv/hls/mystream.m3u8
+#EXTINF:-1,RTV Novi Pazar (Serbia)
+https://tv.rtvnp.rs/stream.m3u8
+#EXTINF:-1,TDI Radio TV (Serbia)
+https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-9975-9665f5605557/master.m3u8
+#EXTINF:-1,TV Jefimija (Serbia)
+https://live.jefimija.eu/hls/stream.m3u8
+#EXTINF:-1,TV Pi Kanal (Serbia)
+https://stream.pikanal.rs/pikanal/pgm.m3u8
+#EXTINF:-1,TV Lux (Slovakia)
+https://stream.tvlux.sk/luxtv/luxtv-livestream/chunklist_w617812057.m3u8
+#EXTINF:-1,BOKTV (South Africa)
+https://livestream2.bokradio.co.za/hls/Bok5c.m3u8
+#EXTINF:-1,ABN (South Korea)
+https://vod2.abn.co.kr/IPHONE/abn.m3u8
+#EXTINF:-1,Arirang TV (South Korea)
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1,EBS 1TV (South Korea)
+https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
+#EXTINF:-1,EBS 2TV (South Korea)
+https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
+#EXTINF:-1,EBS English (South Korea)
+https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
+#EXTINF:-1,EBS Kids (South Korea)
+https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
+#EXTINF:-1,EBS Plus 1 (South Korea)
+https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8
+#EXTINF:-1,EBS Plus 2 (South Korea)
+https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
+#EXTINF:-1,HLAN-DTV (South Korea)
+https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
+#EXTINF:-1,HLCG-DTV (South Korea)
+https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8
+#EXTINF:-1,HLCQ-DTV (South Korea)
+https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8
+#EXTINF:-1,HLDH-DTV (South Korea)
+https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
+#EXTINF:-1,HLDP-DTV (South Korea)
+https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
+#EXTINF:-1,KTV (South Korea)
+https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
+#EXTINF:-1,OUN (South Korea)
+https://live.knou.ac.kr/knou1/live1/playlist.m3u8
+#EXTINF:-1,TBS TV (South Korea)
+https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
+#EXTINF:-1,28 Kanala Tolosa (Spain)
+https://streaming.28kanala.eus/hls/z.m3u8
+#EXTINF:-1,3Cat Cameres del temps (Spain)
+https://directes-tv-int.3catdirectes.cat/live-content/beauties-hls/master.m3u8
+#EXTINF:-1,3Cat Plats bruts (Spain)
+https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
+#EXTINF:-1,3CatInfo (Spain)
+https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
+#EXTINF:-1,Alcarria TV (Spain)
+https://cls.alcarria.tv/alcarriatv/livestream/playlist.m3u8
+#EXTINF:-1,Atlantico Television (Spain)
+https://live.atlanticotelevision.com/hls/hi/index.m3u8
+#EXTINF:-1,BurrianaTeVe (Spain)
+https://stream.burrianateve.com:8443/hls/abr_burrianateve/index.m3u8
+#EXTINF:-1,Canal 56 Castellon (Spain)
+https://videos.canal56.com/directe/stream/index.m3u8
+#EXTINF:-1,Canal Parlamento (Spain)
+https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3u8
+#EXTINF:-1,Clan Internacional (Spain)
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/clan_int_main_1080.m3u8
+#EXTINF:-1,ETB1 (Spain)
+https://multimedia.eitb.eus/live-content/etb1hd-hls/master.m3u8
+#EXTINF:-1,ETB2 (Spain)
+https://multimedia.eitb.eus/live-content/etb2hd-hls/master.m3u8
+#EXTINF:-1,El Toro TV (Spain)
+https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
+#EXTINF:-1,Goierri Irrati Telebista (Spain)
+https://streaming.gitb.eus/hls/z.m3u8
+#EXTINF:-1,Huelva TV (Spain)
+https://directo.huelvatv.com/memfs/fea7d645-d064-45ca-ae1e-31e4fdde255c.m3u8
+#EXTINF:-1,Interalmeria TV (Spain)
+https://interalmeria.tv/directo/live.m3u8
+#EXTINF:-1,OcioNews TV (Spain)
+https://stream.ocionews.com/ocionews/index.m3u8
+#EXTINF:-1,Oizmendi Telebista (Spain)
+https://zuzenean.oizmendi.eus/hls/z.m3u8
+#EXTINF:-1,TVE Internacional America (Spain)
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_576.m3u8
+#EXTINF:-1,TVE Star (Spain)
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_576.m3u8
+#EXTINF:-1,TVOMIX (Spain)
+https://cloud.tvomix.com/TVOMIX/index.m3u8
+#EXTINF:-1,Tele Elx (Spain)
+https://tvdirecto.teleelx.es/stream/teleelx.m3u8
+#EXTINF:-1,Telemotril (Spain)
+https://video.telemotril.com/telemotril-channel-1/index.m3u8
+#EXTINF:-1,Tito TV (Spain)
+https://cloud.tvomix.com/TITOTV/index.m3u8
+#EXTINF:-1,Ventdelnord TV (Spain)
+https://ventdelnord.tv:8080/hls/directe.m3u8
+#EXTINF:-1,Talent TV (Sri Lanka)
+https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8
+#EXTINF:-1,Dabanga TV (Sudan)
+https://hls.dabangasudan.org/hls/stream.m3u8
+#EXTINF:-1,Meteonews (Switzerland)
+https://streaming.meteonews.net/hls/stream.m3u8
+#EXTINF:-1,Charoen Cable 37 TV (Thailand)
+http://www5.cabletv.co.th/StreamToCTV/cablechannel/playlist.m3u8
+#EXTINF:-1,DLTV 1 (Thailand)
+https://cdn-live.dltv.ac.th/dltv01.m3u8
+#EXTINF:-1,DLTV 10 (Thailand)
+https://cdn-live.dltv.ac.th/dltv10.m3u8
+#EXTINF:-1,DLTV 11 (Thailand)
+https://cdn-live.dltv.ac.th/dltv11.m3u8
+#EXTINF:-1,DLTV 12 (Thailand)
+https://cdn-live.dltv.ac.th/dltv12.m3u8
+#EXTINF:-1,DLTV 13 (Thailand)
+https://cdn-live.dltv.ac.th/dltv13.m3u8
+#EXTINF:-1,DLTV 14 (Thailand)
+https://cdn-live.dltv.ac.th/dltv14.m3u8
+#EXTINF:-1,DLTV 15 (Thailand)
+https://cdn-live.dltv.ac.th/dltv15.m3u8
+#EXTINF:-1,DLTV 2 (Thailand)
+https://cdn-live.dltv.ac.th/dltv02.m3u8
+#EXTINF:-1,DLTV 3 (Thailand)
+https://cdn-live.dltv.ac.th/dltv03.m3u8
+#EXTINF:-1,DLTV 4 (Thailand)
+https://cdn-live.dltv.ac.th/dltv04.m3u8
+#EXTINF:-1,DLTV 5 (Thailand)
+https://cdn-live.dltv.ac.th/dltv05.m3u8
+#EXTINF:-1,DLTV 6 (Thailand)
+https://cdn-live.dltv.ac.th/dltv06.m3u8
+#EXTINF:-1,DLTV 7 (Thailand)
+https://cdn-live.dltv.ac.th/dltv07.m3u8
+#EXTINF:-1,DLTV 8 (Thailand)
+https://cdn-live.dltv.ac.th/dltv08.m3u8
+#EXTINF:-1,DLTV 9 (Thailand)
+https://cdn-live.dltv.ac.th/dltv09.m3u8
+#EXTINF:-1,MCOT HD (Thailand)
+https://mcothd-streaming-edge-cdn.mcot.net/tencentmcot/smil:tencentmcot.smil/playlist.m3u8
+#EXTINF:-1,STOU Channel (Thailand)
+https://stream1.stou.ac.th/live/stou_720p/playlist.m3u8
+#EXTINF:-1,Thai Parliament Television (Thailand)
+https://tv-live.tpchannel.org/live/tv.m3u8
+#EXTINF:-1,Top News (Thailand)
+https://live.topnews.co.th/hls/topnews_a_720.m3u8
+#EXTINF:-1,Atlantic TV (Trinidad and Tobago)
+https://trinicricket.com/hls/0/stream.m3u8
+#EXTINF:-1,Bizz TV (Trinidad and Tobago)
+https://stream.bizzmedia.biz/bizz_tv/index.m3u8
+#EXTINF:-1,Smash Radio TT (Trinidad and Tobago)
+https://nginx.smashradiott.com/hls/program/master.m3u8
+#EXTINF:-1,Elyssa TV (Tunisia)
+https://tv.elyssatv.com/live/master.m3u8
+#EXTINF:-1,Mosaique FM (Tunisia)
+https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR
+#EXTINF:-1,4U TV (Turkiye)
+https://hls.4utv.live/hls/stream.m3u8
+#EXTINF:-1,Cine 1 (Turkiye)
+https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
+#EXTINF:-1,Edessa TV (Turkiye)
+https://canli.edessatv.com/hls/stream.m3u8
+#EXTINF:-1,Ekoturk (Turkiye)
+https://cdn.ekoturk.net/hls/master.m3u8
+#EXTINF:-1,GZT (Turkiye)
+https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist.m3u8
+#EXTINF:-1,Grand Cinema (Turkiye)
+https://gcinemahls.wns.live/hls/stream.m3u8
+#EXTINF:-1,Ilke TV (Turkiye)
+https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
+#EXTINF:-1,Moj TV (Turkiye)
+https://mojhls.wns.live/hls/stream.m3u8
+#EXTINF:-1,Power Dance (Turkiye)
+https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
+#EXTINF:-1,Power Love (Turkiye)
+https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
+#EXTINF:-1,Power TV (Turkiye)
+https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
+#EXTINF:-1,PowerTurk Akustik (Turkiye)
+https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
+#EXTINF:-1,PowerTurk Slow (Turkiye)
+https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
+#EXTINF:-1,PowerTurk TV (Turkiye)
+https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
+#EXTINF:-1,PowerTurk Taptaze (Turkiye)
+https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
+#EXTINF:-1,TGRT Haber (Turkiye)
+https://canli.tgrthaber.com/tgrt.m3u8
+#EXTINF:-1,TJK TV (Turkiye)
+https://tjktv-live.tjk.org/tjktv.m3u8
+#EXTINF:-1,TRT Arabi (Turkiye)
+https://tv-trtarabi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT EBA Ortaokul (Turkiye)
+https://tv-e-okul01.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT Kurdî (Turkiye)
+https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT Türk (Turkiye)
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT Çocuk (Turkiye)
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TV 42 (Turkiye)
+https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8
+#EXTINF:-1,TV Den (Turkiye)
+http://canli.tvden.com.tr/hls/live.m3u8
+#EXTINF:-1,Zarok TV (Turkiye)
+https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
+#EXTINF:-1,BBS TV (Uganda)
+https://bbstv.ug/hls/ch01/index.m3u8
+#EXTINF:-1,KBS TV (Uganda)
+https://kbstv.co.ug/live/abr/master.m3u8
+#EXTINF:-1,KTV (Uganda)
+https://stream.kingdommediaug.com/ktv/video.m3u8
+#EXTINF:-1,IRT (Ukraine)
+https://stream.irt.ua/memfs/8fac7cbb-3356-4a03-bb77-4439b727ebd2.m3u8
+#EXTINF:-1,Orbita TV (Ukraine)
+http://ftp.orbita.dn.ua/hls/orbita.m3u8
+#EXTINF:-1,Simon (Ukraine)
+https://hls.simon.ua/live-HD/live/playlist.m3u8
+#EXTINF:-1,Telekanal RAI (Ukraine)
+https://stream.rai.ua/rai/stream.m3u8
+#EXTINF:-1,Al Arabiya (United Arab Emirates)
+https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
+#EXTINF:-1,Al Arabiya Business (United Arab Emirates)
+https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8
+#EXTINF:-1,Al Arabiya Programs (United Arab Emirates)
+https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
+#EXTINF:-1,Al Hadath (United Arab Emirates)
+https://live.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
+#EXTINF:-1,Sky News Arabia (United Arab Emirates)
+https://stream.skynewsarabia.com/hls/sna.m3u8
+#EXTINF:-1,Afghanistan International (United Kingdom)
+https://hls.afintl.com/hls/stream.m3u8
+#EXTINF:-1,Anand TV (United Kingdom)
+https://live-anandtv.anandmedia.net/anandtvapp/anandtv/index.m3u8
+#EXTINF:-1,Celeb TV UK (United Kingdom)
+https://tv.phil.rocks/live/stream.m3u8
+#EXTINF:-1,Dunya News UK (United Kingdom)
+https://ukintl.dunyanews.tv/liveuk/ngrp:dunyalive_all/playlist.m3u8
+#EXTINF:-1,IraneFarda TV (United Kingdom)
+https://iranefardalive.com/stream/live.m3u8
+#EXTINF:-1,iHypnosis TV (United Kingdom)
+https://tv.ihypnosis.org.uk/live/index.m3u8
+#EXTINF:-1,30A Georgia Hollywood Review (United States)
+https://30a-tv.com/gh.m3u8
+#EXTINF:-1,30A Investment Pitch (United States)
+https://30a-tv.com/feeds/xodglobal/30atv.m3u8
+#EXTINF:-1,30A Luxe Life Discovered (United States)
+https://30a-tv.com/feeds/vidaa/luxelife.m3u8
+#EXTINF:-1,30A Ridiculous TV (United States)
+https://30a-tv.com/feeds/720p/63.m3u8
+#EXTINF:-1,30A Sidewalks (United States)
+https://30a-tv.com/sidewalks.m3u8
+#EXTINF:-1,30A TV Classic Movies (United States)
+https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
+#EXTINF:-1,30A Television Channel (United States)
+https://30a-tv.com/feeds/masters/30atv.m3u8
+#EXTINF:-1,30A We Love Cars (United States)
+https://30a-tv.com/feeds/vidaa/cars.m3u8
+#EXTINF:-1,Atlas (United States)
+https://cdn.whiplash.cc/whiplash-atlas/index.m3u8
+#EXTINF:-1,Avang TV (United States)
+https://hls.avang.live/hls/stream.m3u8
+#EXTINF:-1,Bloomberg Originals (United States)
+https://bloomberg.com/media-manifest/streams/qt.m3u8
+#EXTINF:-1,Bloomberg Television (United States)
+https://www.bloomberg.com/media-manifest/streams/us.m3u8
+#EXTINF:-1,CHARGE! (United States)
+https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
+#EXTINF:-1,CT-N Court Feed (United States)
+http://video.ct-n.com/live/ctnSupreme/playlist_DVR.m3u8
+#EXTINF:-1,CT-N Live Stream 2 (United States)
+http://video.ct-n.com/live/web2stream/playlist.m3u8
+#EXTINF:-1,CT-N TV Conneticut (United States)
+http://video.ct-n.com/live/ctnstream/playlist_DVR.m3u8
+#EXTINF:-1,Cartoon Cartoons (United States)
+https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
+#EXTINF:-1,Classic Arts Showcase (United States)
+https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
+#EXTINF:-1,FINTECH.TV (United States)
+https://ftv247iovescdn1.fintech.tv/hls/main.m3u8
+#EXTINF:-1,FNX (United States)
+https://fnx.lls.pbs.org/index.m3u8
+#EXTINF:-1,Fox News Radio (United States)
+https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8
+#EXTINF:-1,Fox Weather (United States)
+https://247wlive.foxweather.com/stream/index.m3u8
+#EXTINF:-1,MTC (United States)
+https://mtchls.wns.live/hls/stream.m3u8
+#EXTINF:-1,Metaleitor TV (United States)
+https://vs20.live.opencaster.com/metaleitortv_423d3342/index.m3u8
+#EXTINF:-1,NTD TV (United States)
+https://live.ntdtv.com/uwlive990/playlist.m3u8
+#EXTINF:-1,NTD TV Asia-Pacific (United States)
+https://live.ntdtv.com/aplive200/playlist.m3u8
+#EXTINF:-1,NTD TV Canada (United States)
+https://live.ntdtv.com/mllive860/playlist.m3u8
+#EXTINF:-1,NTD TV China (United States)
+https://live.ntdtv.com/cnlive900/playlist.m3u8
+#EXTINF:-1,Natick Education Channel (United States)
+https://livestream.telvue.com/natickpegasus1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1,Natick Government Channel (United States)
+https://livestream.telvue.com/natickpegasus3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1,Natick Public Access Channel (United States)
+https://livestream.telvue.com/natickpegasus2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1,National Iranian Congress TV (United States)
+https://tv.iraniancongress.com/stream/tv.m3u8
+#EXTINF:-1,Orange Government Access TV (United States)
+https://livestream.telvue.com/ogat1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1,PBS (United States)
+https://pbs.lls.cdn.pbs.org/est/index.m3u8
+#EXTINF:-1,PBS Kids (United States)
+https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
+#EXTINF:-1,PBS Kids Alaska (United States)
+https://livestream.pbskids.org/out/v1/94b88ad58fc14f84a9382341f1c00b82/akst.m3u8
+#EXTINF:-1,PBS Kids Hawaii (United States)
+https://livestream.pbskids.org/out/v1/aa31792fee094b24b09045483f04d150/hast.m3u8
+#EXTINF:-1,PBS Kids Mountain (United States)
+https://livestream.pbskids.org/out/v1/3fe3030a2c8045a3932f4289d9eba3e6/mst.m3u8
+#EXTINF:-1,PBS Kids Pacific (United States)
+https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8
+#EXTINF:-1,Palm Beaches TV (United States)
+https://live.feed.thepalmbeaches.tv/index.m3u8
+#EXTINF:-1,RCTV3 (United States)
+https://vod.cityofrc.us/live-6/live/stream-1/live.m3u8
+#EXTINF:-1,Rally TV (United States)
+https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
+#EXTINF:-1,Sound View Community Media (United States)
+https://livestream.telvue.com/soundviewcmt2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1,Television Caribe (United States)
+https://televisioncaribe.com/index.m3u8
+#EXTINF:-1,The Nest (United States)
+https://fast-channels.sinclairstoryline.com/THENEST/index.m3u8
+#EXTINF:-1,WCOT (United States)
+https://stream.talgov.net/WCOT/smil:WCOT.smil/playlist.m3u8
+#EXTINF:-1,Whiplash (United States)
+https://cdn.whiplash.cc/whiplash/index.m3u8
+#EXTINF:-1,Whiplash Cinema (United States)
+https://cdn.whiplash.cc/whiplash-cinema/index.m3u8
+#EXTINF:-1,Whiplash II (United States)
+https://cdn.whiplash.cc/whiplash-2/index.m3u8
+#EXTINF:-1,Window TV (United States)
+https://cdn.whiplash.cc/whiplash-windowtv/index.m3u8
+#EXTINF:-1,Yuma Channel 72 (United States)
+https://livestream.telvue.com/yumaaz1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1,Yuma Channel 73 (United States)
+https://livestream.telvue.com/yumaaz2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1,Canal I (Venezuela)
+https://streaming.canal-i.com/canal-i/live/master.m3u8
+#EXTINF:-1,Maxima TV (Venezuela)
+https://maximatv.net/hls/stream.m3u8
+#EXTINF:-1,Can Tho TV (Vietnam)
+https://live.canthotv.vn/live/tv/chunklist.m3u8
+#EXTINF:-1,Lang Son TV (Vietnam)
+https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/playlist.m3u8
+#EXTINF:-1,QPVN (Vietnam)
+https://qpvn.vn/live/qpvn/master.m3u8
+#EXTINF:-1,Thai Nguyen TV (Vietnam)
+https://streaming.thainguyentv.vn/hls/livestream.m3u8
