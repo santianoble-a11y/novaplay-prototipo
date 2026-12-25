@@ -1,0 +1,995 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AlternaTV.ar@SD" group-title="Cultura",AlternaTV (Argentina)
+https://tv.alterna.ar/web/live.m3u8
+#EXTINF:-1 tvg-id="ORFIII.at@HD" group-title="Cultura",ORF III (Austria)
+https://orf3.mdn.ors.at/orf/orf3/qxa/manifest.m3u8
+#EXTINF:-1 tvg-id="BAMTV.be@SD" group-title="Cultura",BAM-TV (Belgium)
+https://bamlive.tv/hls/bamtv.m3u8
+#EXTINF:-1 tvg-id="CanalGov.br@SD" group-title="Cultura",Canal Gov (Brazil)
+https://canalgov-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="TVCamara.br@SD" group-title="Cultura",TV Câmara (Brazil)
+https://stream3.camara.gov.br/tv1/manifest.m3u8
+#EXTINF:-1 tvg-id="TVUFOP.br@HD" group-title="Cultura",TV UFOP (Brazil)
+https://app.tvufop.com.br/hls/tvufop.m3u8
+#EXTINF:-1 tvg-id="EBCGeneralEducation.kh@SD" group-title="Cultura",EBC General Education (Cambodia)
+https://iptv.ebc.edu.kh/iptv/channel/1.m3u8
+#EXTINF:-1 tvg-id="EBCLifelongLearning.kh@SD" group-title="Cultura",EBC Lifelong Learning (Cambodia)
+https://iptv.ebc.edu.kh/iptv/channel/2.m3u8
+#EXTINF:-1 tvg-id="DoyelTV.ca@SD" group-title="Cultura",Doyel TV (Canada)
+https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8
+#EXTINF:-1 tvg-id="Savoirmedia.ca@CFTUDT" group-title="Cultura",Savoir media (Canada)
+https://hls.savoir.media/live/stream.m3u8
+#EXTINF:-1 tvg-id="RadioSuyaiTV.cl@HD" group-title="Cultura",Radio Suyai TV (Chile)
+https://trun.suyaitv.cl/memfs/d0835165-7fb4-4982-8336-84a7f4522908.m3u8
+#EXTINF:-1 tvg-id="SuyaiTV.cl@HD" group-title="Cultura",Suyai TV (Chile)
+https://trun.suyaitv.cl/memfs/1255a743-cd41-40a8-86c4-d264ee16ebf3.m3u8
+#EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" group-title="Cultura",CGTN Documentary (China)
+https://english-livebkali.cgtn.com/live/doccgtn.m3u8
+#EXTINF:-1 tvg-id="TVfromtheDanishParliament.dk" group-title="Cultura",Folketinget TV (Denmark)
+https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8
+#EXTINF:-1 tvg-id="TVLegislativa.ec@SD" group-title="Cultura",TV Legislativa (Ecuador)
+https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AnimationVideoPhotoWebTV.fr@HD" group-title="Cultura",AnimationVideoPhoto WebTV (France)
+https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
+#EXTINF:-1 tvg-id="NRWision.de@SD" group-title="Cultura",NRWision (Germany)
+https://fms.nrwision.de/live/ngrp:livestreamHD.stream/playlist.m3u8
+#EXTINF:-1 group-title="Cultura",Vouli TV (Greece)
+https://diavlos-cache.cnt.grnet.gr/parltv/webtv-1b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="SansadTV1.in@SD" group-title="Cultura",Sansad TV 1 (India)
+https://playhls.media.nic.in/hls/live/lstv/lstv.m3u8
+#EXTINF:-1 tvg-id="SansadTV2.in@HD" group-title="Cultura",Sansad TV 2 (India)
+https://playhls.media.nic.in/hls/live/rstv/rstv.m3u8
+#EXTINF:-1 tvg-id="SaliraTV.id@SD" group-title="Cultura",Salira TV (Indonesia)
+https://live.salira.tv/p/3870/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="TVRIWorld.id@SD" group-title="Cultura",TVRI World (Indonesia)
+https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
+#EXTINF:-1 tvg-id="PatefonaTV.il@SD" group-title="Cultura",Patefona TV (Israel)
+https://tv.patefona.com/tv/live.m3u8
+#EXTINF:-1 tvg-id="SenatoTV.it" group-title="Cultura",Senato TV (Italy)
+https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8
+#EXTINF:-1 tvg-id="UniNettunoUniversityTV.it" group-title="Cultura",UniNettuno University TV (Italy)
+https://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" group-title="Cultura",NHK World-Japan (Japan)
+https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1 tvg-id="Madaniyat.kg@SD" group-title="Cultura",Madaniyat (Kyrgyzstan)
+https://stream.utrk.kg/tv/madanyat/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalOnce.mx@HD" group-title="Cultura",Canal Once (Mexico)
+https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
+#EXTINF:-1 tvg-id="PrivescEuTV.md@SD" group-title="Cultura",Privesc.Eu TV (Moldova)
+https://cachestar.privesc.eu/liniar/moldova/playlist.m3u8
+#EXTINF:-1 tvg-id="JinTV.nl@SD" group-title="Cultura",Jin TV (Netherlands)
+https://live.jintv.org/medialive/jintv.m3u8
+#EXTINF:-1 group-title="Cultura",Qatar Television The Holy Quran (Qatar)
+https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master1080p.m3u8
+#EXTINF:-1 tvg-id="EBS1TV.kr@SD" group-title="Cultura",EBS 1TV (South Korea)
+https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="EBS2TV.kr@SD" group-title="Cultura",EBS 2TV (South Korea)
+https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="EBSEnglish.kr" group-title="Cultura",EBS English (South Korea)
+https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="EBSPlus1.kr" group-title="Cultura",EBS Plus 1 (South Korea)
+https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="EBSPlus2.kr@SD" group-title="Cultura",EBS Plus 2 (South Korea)
+https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="KTV.kr@SD" group-title="Cultura",KTV (South Korea)
+https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="OUN.kr@SD" group-title="Cultura",OUN (South Korea)
+https://live.knou.ac.kr/knou1/live1/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalParlamento.es@SD" group-title="Cultura",Canal Parlamento (Spain)
+https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3u8
+#EXTINF:-1 tvg-id="OizmendiTelebista.es@SD" group-title="Cultura",Oizmendi Telebista (Spain)
+https://zuzenean.oizmendi.eus/hls/z.m3u8
+#EXTINF:-1 tvg-id="DabangaTV.sd@SD" group-title="Cultura",Dabanga TV (Sudan)
+https://hls.dabangasudan.org/hls/stream.m3u8
+#EXTINF:-1 tvg-id="DLTV1.th@SD" group-title="Cultura",DLTV 1 (Thailand)
+https://cdn-live.dltv.ac.th/dltv01.m3u8
+#EXTINF:-1 tvg-id="DLTV10.th@SD" group-title="Cultura",DLTV 10 (Thailand)
+https://cdn-live.dltv.ac.th/dltv10.m3u8
+#EXTINF:-1 tvg-id="DLTV11.th@SD" group-title="Cultura",DLTV 11 (Thailand)
+https://cdn-live.dltv.ac.th/dltv11.m3u8
+#EXTINF:-1 tvg-id="DLTV12.th@SD" group-title="Cultura",DLTV 12 (Thailand)
+https://cdn-live.dltv.ac.th/dltv12.m3u8
+#EXTINF:-1 tvg-id="DLTV13.th@SD" group-title="Cultura",DLTV 13 (Thailand)
+https://cdn-live.dltv.ac.th/dltv13.m3u8
+#EXTINF:-1 tvg-id="DLTV14.th@SD" group-title="Cultura",DLTV 14 (Thailand)
+https://cdn-live.dltv.ac.th/dltv14.m3u8
+#EXTINF:-1 tvg-id="DLTV15.th@SD" group-title="Cultura",DLTV 15 (Thailand)
+https://cdn-live.dltv.ac.th/dltv15.m3u8
+#EXTINF:-1 tvg-id="DLTV2.th@SD" group-title="Cultura",DLTV 2 (Thailand)
+https://cdn-live.dltv.ac.th/dltv02.m3u8
+#EXTINF:-1 tvg-id="DLTV3.th@SD" group-title="Cultura",DLTV 3 (Thailand)
+https://cdn-live.dltv.ac.th/dltv03.m3u8
+#EXTINF:-1 tvg-id="DLTV4.th@SD" group-title="Cultura",DLTV 4 (Thailand)
+https://cdn-live.dltv.ac.th/dltv04.m3u8
+#EXTINF:-1 tvg-id="DLTV5.th@SD" group-title="Cultura",DLTV 5 (Thailand)
+https://cdn-live.dltv.ac.th/dltv05.m3u8
+#EXTINF:-1 tvg-id="DLTV6.th@SD" group-title="Cultura",DLTV 6 (Thailand)
+https://cdn-live.dltv.ac.th/dltv06.m3u8
+#EXTINF:-1 tvg-id="DLTV7.th@SD" group-title="Cultura",DLTV 7 (Thailand)
+https://cdn-live.dltv.ac.th/dltv07.m3u8
+#EXTINF:-1 tvg-id="DLTV8.th@SD" group-title="Cultura",DLTV 8 (Thailand)
+https://cdn-live.dltv.ac.th/dltv08.m3u8
+#EXTINF:-1 tvg-id="DLTV9.th@SD" group-title="Cultura",DLTV 9 (Thailand)
+https://cdn-live.dltv.ac.th/dltv09.m3u8
+#EXTINF:-1 tvg-id="ThaiParliamentTelevision.th@SD" group-title="Cultura",Thai Parliament Television (Thailand)
+https://tv-live.tpchannel.org/live/tv.m3u8
+#EXTINF:-1 tvg-id="GZT.tr@SD" group-title="Cultura",GZT (Turkiye)
+https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist.m3u8
+#EXTINF:-1 group-title="Cultura",TRT EBA Ortaokul (Turkiye)
+https://tv-e-okul01.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="AlArabiyaPrograms.ae@SD" group-title="Cultura",Al Arabiya Programs (United Arab Emirates)
+https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="iHypnosisTV.uk@SD" group-title="Cultura",iHypnosis TV (United Kingdom)
+https://tv.ihypnosis.org.uk/live/index.m3u8
+#EXTINF:-1 tvg-id="Atlas.us@SD" group-title="Cultura",Atlas (United States)
+https://cdn.whiplash.cc/whiplash-atlas/index.m3u8
+#EXTINF:-1 tvg-id="BloombergOriginals.us@US" group-title="Cultura",Bloomberg Originals (United States)
+https://bloomberg.com/media-manifest/streams/qt.m3u8
+#EXTINF:-1 tvg-id="ClassicArtsShowcase.us@SD" group-title="Cultura",Classic Arts Showcase (United States)
+https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
+#EXTINF:-1 tvg-id="FNX.us@SD" group-title="Cultura",FNX (United States)
+https://fnx.lls.pbs.org/index.m3u8
+#EXTINF:-1 tvg-id="NatickEducationChannel.us@SD" group-title="Cultura",Natick Education Channel (United States)
+https://livestream.telvue.com/natickpegasus1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="NatickGovernmentChannel.us@SD" group-title="Cultura",Natick Government Channel (United States)
+https://livestream.telvue.com/natickpegasus3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="OrangeGovernmentAccessTV.us@SD" group-title="Cultura",Orange Government Access TV (United States)
+https://livestream.telvue.com/ogat1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="PBS.us@East" group-title="Cultura",PBS (United States)
+https://pbs.lls.cdn.pbs.org/est/index.m3u8
+#EXTINF:-1 tvg-id="YumaChannel72.us@SD" group-title="Cultura",Yuma Channel 72 (United States)
+https://livestream.telvue.com/yumaaz1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="YumaChannel73.us@SD" group-title="Cultura",Yuma Channel 73 (United States)
+https://livestream.telvue.com/yumaaz2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="DTPlay.bo@SD" group-title="Deportes",DT Play (Bolivia)
+https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
+#EXTINF:-1 tvg-id="TRSport.it@SD" group-title="Deportes",TR Sport (Italy)
+https://livetr.teleromagna.it/mia/live/playlist.m3u8
+#EXTINF:-1 tvg-id="MNBSport.mn@SD" group-title="Deportes",MNB Sport (Mongolia)
+https://live.mnb.mn/hls/mnb_sport.stream.m3u8
+#EXTINF:-1 tvg-id="AstrahanRuSport.ru@SD" group-title="Deportes",Astrahan.Ru Sport (Russia)
+https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
+#EXTINF:-1 tvg-id="TalentTV.lk@HD" group-title="Deportes",Talent TV (Sri Lanka)
+https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8
+#EXTINF:-1 tvg-id="TJKTV.tr@SD" group-title="Deportes",TJK TV (Turkiye)
+https://tjktv-live.tjk.org/tjktv.m3u8
+#EXTINF:-1 tvg-id="RallyTV.us@SD" group-title="Deportes",Rally TV (United States)
+https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
+#EXTINF:-1 tvg-id="AlbKanaleMusicTV.al@HD" group-title="Entretenimiento",AlbKanale Music TV (Albania)
+https://albportal.net/albkanalemusic.m3u8
+#EXTINF:-1 tvg-id="ShowPlusTV.az" group-title="Entretenimiento",Show Plus TV (Azerbaijan)
+https://rtmp.showplus.tv/hls/myshow.m3u8
+#EXTINF:-1 tvg-id="ElementalChannel.br@SD" group-title="Entretenimiento",Elemental Channel (Brazil)
+https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
+#EXTINF:-1 tvg-id="KpopTVPlay.br@SD" group-title="Entretenimiento",KpopTV Play (Brazil)
+https://live.kpoptv.top/cdn/index.m3u8
+#EXTINF:-1 tvg-id="RTNBDivertissement.bi@SD" group-title="Entretenimiento",RTNB Divertissement (Burundi)
+https://tv2-stream.rtnb.bi/hls/master.m3u8
+#EXTINF:-1 tvg-id="Wapp.cl@SD" group-title="Entretenimiento",Wapp (Chile)
+https://stream.wapptv.cl/video/index.m3u8
+#EXTINF:-1 tvg-id="BuenisimaRadioTV.co@SD" group-title="Entretenimiento",Buenisima Radio TV (Colombia)
+https://canal.mediaserver.com.co/live/buenisimatv.m3u8
+#EXTINF:-1 tvg-id="ParrandaVallenata.co@SD" group-title="Entretenimiento",Parranda Vallenata (Colombia)
+https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8
+#EXTINF:-1 tvg-id="SupermusicaTV.co@SD" group-title="Entretenimiento",Supermusica TV (Colombia)
+https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
+#EXTINF:-1 tvg-id="ShiftTV.hr@SD" group-title="Entretenimiento",Shift TV (Croatia)
+https://hls.shift.tv/live/shifttv/playlist.m3u8
+#EXTINF:-1 tvg-id="BonceTV.cw@SD" group-title="Entretenimiento",Bonce TV (Curacao)
+https://seswa.bonce.tv/hls/bonceswa.m3u8
+#EXTINF:-1 tvg-id="HypeRadioTV.cw@SD" group-title="Entretenimiento",Hype Radio TV (Curacao)
+https://stream.hyperadio.nl/tv/master.m3u8
+#EXTINF:-1 tvg-id="GiTelevision.do@SD" group-title="Entretenimiento",Gi Television (Dominican Republic)
+https://canal.gitelevisionserver.com/live/DIEEFIh506fL8huspvl0f0c2PZF3/index.m3u8
+#EXTINF:-1 tvg-id="TVCanalSur.do@SD" group-title="Entretenimiento",TV Canal Sur (Dominican Republic)
+https://streamtvs.tvcanalsur.com.do/hls/stream.m3u8
+#EXTINF:-1 tvg-id="SolTV.gq@SD" group-title="Entretenimiento",SolTV (Equatorial Guinea)
+https://stream.solmediaeg.com/soltv/soltv.m3u8
+#EXTINF:-1 tvg-id="ETVPlus.ee@SD" group-title="Entretenimiento",ETV+ (Estonia)
+https://sb.err.ee/live/etvpluss.m3u8
+#EXTINF:-1 tvg-id="VantageClassic.ee@HD" group-title="Entretenimiento",Vantage Classic (Estonia)
+https://hls.vantagetv.ee/vclassic_stream/index.m3u8
+#EXTINF:-1 tvg-id="VantageDance.ee@HD" group-title="Entretenimiento",Vantage Dance (Estonia)
+https://hls.vantagetv.ee/vdance_stream/main_stream.m3u8
+#EXTINF:-1 tvg-id="VantageMusic.ee@HD" group-title="Entretenimiento",Vantage Music (Estonia)
+https://hls.vantagetv.ee/vmusic_stream/main_stream.m3u8
+#EXTINF:-1 tvg-id="VantageRock.ee@HD" group-title="Entretenimiento",Vantage Rock (Estonia)
+https://hls.vantagetv.ee/vrock_stream/index.m3u8
+#EXTINF:-1 tvg-id="NavahangTV.fi@SD" group-title="Entretenimiento",Navahang TV (Finland)
+https://hls.navahang.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="4Music.fr@SD" group-title="Entretenimiento",4 Music (France)
+https://musichls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="4Kurd.fr@SD" group-title="Entretenimiento",4Kurd (France)
+https://4kuhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AirConnectTV.fr@SD" group-title="Entretenimiento",Air Connect TV (France)
+https://tv.airconnectradio.com/live.m3u8
+#EXTINF:-1 tvg-id="TV5MondeStyle.fr@SD" group-title="Entretenimiento",TV5Monde Style (France)
+https://ott.tv5monde.com/Content/HLS/Live/channel(style1)/variant.m3u8
+#EXTINF:-1 tvg-id="DASDING908.de@SD" group-title="Entretenimiento",DASDING 90.8 (Germany)
+https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master.m3u8
+#EXTINF:-1 tvg-id="TVBozsikeHamburgHD.de@HD" group-title="Entretenimiento",TV Bozsike Hamburg HD (Germany)
+https://rtmp.radiobozsike.com/hls/stream1.m3u8
+#EXTINF:-1 tvg-id="StarChannelInternational.gr@HD" group-title="Entretenimiento",Star Channel International (Greece)
+https://livestar.siliconweb.com/starvod/star_int/star_inthd.m3u8
+#EXTINF:-1 tvg-id="ImagenFM1051.hn@SD" group-title="Entretenimiento",Imagen FM 105.1 (Honduras)
+https://streaming.imagenfm105-1.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="RadioIdeal.hn@SD" group-title="Entretenimiento",Radio Ideal (Honduras)
+https://www.idealfm104-7.com/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="K100.is@SD" group-title="Entretenimiento",K100 (Iceland)
+https://k100streymi.mbl.is/beint/k100/index.m3u8
+#EXTINF:-1 tvg-id="AlankarTV.in@SD" group-title="Entretenimiento",Alankar TV (India)
+https://livetv.tarangplus.in/alankar-origin/live/playlist.m3u8
+#EXTINF:-1 tvg-id="KCLTV.in@SD" group-title="Entretenimiento",KCL TV (India)
+https://kcltv.livebox.co.in/kclhls/live.m3u8
+#EXTINF:-1 tvg-id="TarangMusic.in@SD" group-title="Entretenimiento",Tarang Music (India)
+https://livetv.tarangplus.in/tarangmusic-origin/live/playlist.m3u8
+#EXTINF:-1 tvg-id="TarangTV.in@SD" group-title="Entretenimiento",Tarang TV (India)
+https://livetv.tarangplus.in/tarangtv-origin/live/playlist.m3u8
+#EXTINF:-1 tvg-id="ZBCinema.in@HD" group-title="Entretenimiento",ZB Cinema (India)
+https://server.zillarbarta.com/ZBCINEMA/index.m3u8
+#EXTINF:-1 tvg-id="ZBMusic.in@HD" group-title="Entretenimiento",ZB Music (India)
+https://server.zillarbarta.com/zbmusic/index.m3u8
+#EXTINF:-1 tvg-id="ZillarBartaNews.in@HD" group-title="Entretenimiento",ZillarBarta News (India)
+https://server.zillarbarta.com/zillarbarta/index.m3u8
+#EXTINF:-1 tvg-id="DensFoodChannel.id@SD" group-title="Entretenimiento",Dens Food Channel (Indonesia)
+https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
+#EXTINF:-1 tvg-id="247BoxTV.ir@SD" group-title="Entretenimiento",247 Box TV (Iran)
+https://hls.247box.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AVAFamily.ir@SD" group-title="Entretenimiento",AVA Family (Iran)
+https://familyhls.avatv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AVASeries.ir@SD" group-title="Entretenimiento",AVA Series (Iran)
+https://avaserieshls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="FX2.ir@SD" group-title="Entretenimiento",FX 2 (Iran)
+https://toonixhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="MetaFilmTV.ir@SD" group-title="Entretenimiento",Meta Film TV (Iran)
+https://metafilmhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="OXIRTV.ir@SD" group-title="Entretenimiento",OXIR TV (Iran)
+https://hls.oxir.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="PeerTVAltoAdige.it@SD" group-title="Entretenimiento",Peer TV Alto Adige (Italy)
+https://iptv.peer.biz/live/peertv-it.m3u8
+#EXTINF:-1 tvg-id="PeerTVSouthTyrol.it@SD" group-title="Entretenimiento",Peer TV South Tyrol (Italy)
+https://iptv.peer.biz/live/peertv-en.m3u8
+#EXTINF:-1 tvg-id="PeerTVSudtirol.it@SD" group-title="Entretenimiento",Peer TV Sudtirol (Italy)
+https://iptv.peer.biz/live/peertv.m3u8
+#EXTINF:-1 tvg-id="RadioItaliaTV.it@SD" group-title="Entretenimiento",Radio Italia TV (Italy)
+https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
+#EXTINF:-1 tvg-id="LRTKlasika.lt@SD" group-title="Entretenimiento",LRT Klasika (Lithuania)
+https://stream-live.lrt.lt/klasika/master.m3u8
+#EXTINF:-1 tvg-id="LRTOpus.lt@SD" group-title="Entretenimiento",LRT Opus (Lithuania)
+https://stream-live.lrt.lt/opus/master.m3u8
+#EXTINF:-1 tvg-id="LuxembourgGlobalRadioTV.lu@HD" group-title="Entretenimiento",Luxembourg Global Radio TV (Luxembourg)
+https://stream.globalradio.lu/lgr/index.m3u8
+#EXTINF:-1 tvg-id="RTLGold.lu@SD" group-title="Entretenimiento",RTL Gold (Luxembourg)
+https://stream.rtl.lu/data/live/tele/rtlgold/playlist.m3u8
+#EXTINF:-1 tvg-id="TodayRadio.lu@SD" group-title="Entretenimiento",Today Radio (Luxembourg)
+https://stream.rtl.lu/data/live/tele/rtltodayradio/playlist.m3u8
+#EXTINF:-1 tvg-id="MaahTV.my@SD" group-title="Entretenimiento",Maah TV (Malaysia)
+https://hls.maahtv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AgroTVMoldova.md@SD" group-title="Entretenimiento",Agro TV Moldova (Moldova)
+https://live.agrotv.md/hls/agrotv/index.m3u8
+#EXTINF:-1 tvg-id="BusuiocTV.md@SD" group-title="Entretenimiento",Busuioc TV (Moldova)
+https://live.busuioctv.md/hls/busuioctv/index.m3u8
+#EXTINF:-1 tvg-id="TezaurTV.md@SD" group-title="Entretenimiento",Tezaur TV (Moldova)
+https://tezaurtv.md/stream/index.m3u8
+#EXTINF:-1 tvg-id="BEATTV.nl@SD" group-title="Entretenimiento",BEATTV (Netherlands)
+https://tv.beatfm.nl/live.m3u8
+#EXTINF:-1 tvg-id="RadioNLTV.nl@SD" group-title="Entretenimiento",RadioNL TV (Netherlands)
+https://stream.radionl.tv/radionltv/radionltv/playlist.m3u8
+#EXTINF:-1 tvg-id="ATMRozrywka.pl@HD" group-title="Entretenimiento",ATM Rozrywka (Poland)
+https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8
+#EXTINF:-1 tvg-id="BialogardzkaTelewizjaKablowa.pl@HD" group-title="Entretenimiento",Bialogardzka Telewizja Kablowa (Poland)
+https://bsmbialogard.pl/live/index.m3u8
+#EXTINF:-1 tvg-id="RadiowaCzworka.pl@SD" group-title="Entretenimiento",Radiowa Czworka (Poland)
+https://stream14.polskieradio.pl/pr4_video/video_pr4.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="TVKSMNT.pl@HD" group-title="Entretenimiento",TVK SMNT (Poland)
+https://tvk.smnt.pl/memfs/cf3a66ef-133a-4579-86da-5995ab23ae2a.m3u8
+#EXTINF:-1 tvg-id="AtomicAcademyTV.ro@SD" group-title="Entretenimiento",Atomic Academy TV (Romania)
+https://atomic.streamnet.ro/academia.m3u8
+#EXTINF:-1 tvg-id="AtomicTV.ro@SD" group-title="Entretenimiento",Atomic TV (Romania)
+https://atomic.streamnet.ro/atomictv.m3u8
+#EXTINF:-1 tvg-id="EMITV.ro@SD" group-title="Entretenimiento",EMI TV (Romania)
+https://astra.emitv.ro/hls/emi/index.m3u8
+#EXTINF:-1 tvg-id="ImpactTVDance.ro@SD" group-title="Entretenimiento",Impact TV Dance (Romania)
+https://online.tvimpact.live/hls/dancetv.m3u8
+#EXTINF:-1 tvg-id="ImpactTVManele.ro@SD" group-title="Entretenimiento",Impact TV Manele (Romania)
+https://online.tvimpact.live/hls/impact_tv.m3u8
+#EXTINF:-1 tvg-id="Tele7music.ro@SD" group-title="Entretenimiento",Tele7music (Romania)
+https://live.tele7music.ro/hls/stream/index.m3u8
+#EXTINF:-1 tvg-id="TequilaMusicTV.ro@SD" group-title="Entretenimiento",Tequila Music TV (Romania)
+https://stream.tequilamusic.net/hls/tequila_tv.m3u8
+#EXTINF:-1 tvg-id="ANTENNA2000sMovies.ru@HD" group-title="Entretenimiento",ANTENNA 2000s Movies (Russia)
+https://live.antenna-tv.com/2000s/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNA70sMovies.ru@HD" group-title="Entretenimiento",ANTENNA 70s Movies (Russia)
+https://live.antenna-tv.com/70s/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNA80sMovies.ru@HD" group-title="Entretenimiento",ANTENNA 80s Movies (Russia)
+https://live.antenna-tv.com/80s/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAActionComedy.ru@HD" group-title="Entretenimiento",ANTENNA Action Comedy (Russia)
+https://live.antenna-tv.com/komedii-boeviki/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAAdventure.ru@HD" group-title="Entretenimiento",ANTENNA Adventure (Russia)
+https://live.antenna-tv.com/priklyucheniya/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAAmoral.ru@HD" group-title="Entretenimiento",ANTENNA Amoral (Russia)
+https://live.antenna-tv.com/amoral/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAChinaHongKong.ru@HD" group-title="Entretenimiento",ANTENNA China & Hong Kong (Russia)
+https://live.antenna-tv.com/kitay/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAComedy.ru@HD" group-title="Entretenimiento",ANTENNA Comedy (Russia)
+https://live.antenna-tv.com/komedii/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNACrime.ru@HD" group-title="Entretenimiento",ANTENNA Crime (Russia)
+https://live.antenna-tv.com/kriminal-film/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNADetective.ru@HD" group-title="Entretenimiento",ANTENNA Detective (Russia)
+https://live.antenna-tv.com/detektivy/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNADisasterMovies.ru@HD" group-title="Entretenimiento",ANTENNA Disaster Movies (Russia)
+https://live.antenna-tv.com/katastrofy/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAEpicsLegends.ru@HD" group-title="Entretenimiento",ANTENNA Epics & Legends (Russia)
+https://live.antenna-tv.com/epos/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAFamily.ru@HD" group-title="Entretenimiento",ANTENNA Family (Russia)
+https://live.antenna-tv.com/dlya-semi/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAFantasy.ru@HD" group-title="Entretenimiento",ANTENNA Fantasy (Russia)
+https://live.antenna-tv.com/fentezi/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAGermanCinema.ru@HD" group-title="Entretenimiento",ANTENNA German Cinema (Russia)
+https://live.antenna-tv.com/nemeckoe/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAHistoryMovies.ru@HD" group-title="Entretenimiento",ANTENNA History Movies (Russia)
+https://live.antenna-tv.com/istoriya/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAHollywoodClassics.ru@HD" group-title="Entretenimiento",ANTENNA Hollywood Classics (Russia)
+https://live.antenna-tv.com/gollivud-klassika/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAHorror.ru@HD" group-title="Entretenimiento",ANTENNA Horror (Russia)
+https://live.antenna-tv.com/uzhasy/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAHorrorComedy.ru@HD" group-title="Entretenimiento",ANTENNA Horror Comedy (Russia)
+https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAMafiaGangsters.ru@HD" group-title="Entretenimiento",ANTENNA Mafia & Gangsters (Russia)
+https://live.antenna-tv.com/mafiya/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAMartialArts.ru@HD" group-title="Entretenimiento",ANTENNA Martial Arts (Russia)
+https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAMonstersZombies.ru@HD" group-title="Entretenimiento",ANTENNA Monsters & Zombies (Russia)
+https://live.antenna-tv.com/monstry/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNANewReleases.ru@HD" group-title="Entretenimiento",ANTENNA New Releases (Russia)
+https://live.antenna-tv.com/novinki/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNANoir.ru@HD" group-title="Entretenimiento",ANTENNA Noir (Russia)
+https://live.antenna-tv.com/noir/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAWar.ru@HD" group-title="Entretenimiento",ANTENNA War (Russia)
+https://live.antenna-tv.com/voennye/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAWesterns.ru@HD" group-title="Entretenimiento",ANTENNA Westerns (Russia)
+https://live.antenna-tv.com/vesterny/index.m3u8
+#EXTINF:-1 tvg-id="TDIRadioTV.rs@SD" group-title="Entretenimiento",TDI Radio TV (Serbia)
+https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-9975-9665f5605557/master.m3u8
+#EXTINF:-1 tvg-id="BOKTV.za@SD" group-title="Entretenimiento",BOKTV (South Africa)
+https://livestream2.bokradio.co.za/hls/Bok5c.m3u8
+#EXTINF:-1 tvg-id="3CatPlatsbruts.es@SD" group-title="Entretenimiento",3Cat Plats bruts (Spain)
+https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
+#EXTINF:-1 tvg-id="TitoTV.es@HD" group-title="Entretenimiento",Tito TV (Spain)
+https://cloud.tvomix.com/TITOTV/index.m3u8
+#EXTINF:-1 tvg-id="TVEStar.es@SD" group-title="Entretenimiento",TVE Star (Spain)
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_576.m3u8
+#EXTINF:-1 tvg-id="TVOMIX.es@HD" group-title="Entretenimiento",TVOMIX (Spain)
+https://cloud.tvomix.com/TVOMIX/index.m3u8
+#EXTINF:-1 tvg-id="AtlanticTV.tt@SD" group-title="Entretenimiento",Atlantic TV (Trinidad and Tobago)
+https://trinicricket.com/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="BizzTV.tt@SD" group-title="Entretenimiento",Bizz TV (Trinidad and Tobago)
+https://stream.bizzmedia.biz/bizz_tv/index.m3u8
+#EXTINF:-1 tvg-id="SmashRadioTT.tt@HD" group-title="Entretenimiento",Smash Radio TT (Trinidad and Tobago)
+https://nginx.smashradiott.com/hls/program/master.m3u8
+#EXTINF:-1 tvg-id="MosaiqueFM.tn@SD" group-title="Entretenimiento",Mosaique FM (Tunisia)
+https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR
+#EXTINF:-1 tvg-id="4UTV.tr@SD" group-title="Entretenimiento",4U TV (Turkiye)
+https://hls.4utv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="EdessaTV.tr@SD" group-title="Entretenimiento",Edessa TV (Turkiye)
+https://canli.edessatv.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="GrandCinema.tr@SD" group-title="Entretenimiento",Grand Cinema (Turkiye)
+https://gcinemahls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="PowerDance.tr@SD" group-title="Entretenimiento",Power Dance (Turkiye)
+https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerLove.tr@SD" group-title="Entretenimiento",Power Love (Turkiye)
+https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerTurkAkustik.tr@SD" group-title="Entretenimiento",PowerTurk Akustik (Turkiye)
+https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerTurkSlow.tr@SD" group-title="Entretenimiento",PowerTurk Slow (Turkiye)
+https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerTurkTaptaze.tr@SD" group-title="Entretenimiento",PowerTurk Taptaze (Turkiye)
+https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="CelebTVUK.uk@HD" group-title="Entretenimiento",Celeb TV UK (United Kingdom)
+https://tv.phil.rocks/live/stream.m3u8
+#EXTINF:-1 tvg-id="30AGeorgiaHollywoodReview.us@SD" group-title="Entretenimiento",30A Georgia Hollywood Review (United States)
+https://30a-tv.com/gh.m3u8
+#EXTINF:-1 tvg-id="30ALuxeLifeDiscovered.us@SD" group-title="Entretenimiento",30A Luxe Life Discovered (United States)
+https://30a-tv.com/feeds/vidaa/luxelife.m3u8
+#EXTINF:-1 tvg-id="30ARidiculousTV.us@SD" group-title="Entretenimiento",30A Ridiculous TV (United States)
+https://30a-tv.com/feeds/720p/63.m3u8
+#EXTINF:-1 tvg-id="30ASidewalks.us@SD" group-title="Entretenimiento",30A Sidewalks (United States)
+https://30a-tv.com/sidewalks.m3u8
+#EXTINF:-1 tvg-id="30ATelevisionChannel.us@SD" group-title="Entretenimiento",30A Television Channel (United States)
+https://30a-tv.com/feeds/masters/30atv.m3u8
+#EXTINF:-1 tvg-id="30ATVClassicMovies.us@SD" group-title="Entretenimiento",30A TV Classic Movies (United States)
+https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
+#EXTINF:-1 tvg-id="30AWeLoveCars.us@SD" group-title="Entretenimiento",30A We Love Cars (United States)
+https://30a-tv.com/feeds/vidaa/cars.m3u8
+#EXTINF:-1 tvg-id="AvangTV.us@SD" group-title="Entretenimiento",Avang TV (United States)
+https://hls.avang.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Charge.us@SD" group-title="Entretenimiento",CHARGE! (United States)
+https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
+#EXTINF:-1 tvg-id="MetaleitorTV.us@SD" group-title="Entretenimiento",Metaleitor TV (United States)
+https://vs20.live.opencaster.com/metaleitortv_423d3342/index.m3u8
+#EXTINF:-1 tvg-id="PalmBeachesTV.us@SD" group-title="Entretenimiento",Palm Beaches TV (United States)
+https://live.feed.thepalmbeaches.tv/index.m3u8
+#EXTINF:-1 tvg-id="TelevisionCaribe.us@HD" group-title="Entretenimiento",Television Caribe (United States)
+https://televisioncaribe.com/index.m3u8
+#EXTINF:-1 tvg-id="TheNest.us@SD" group-title="Entretenimiento",The Nest (United States)
+https://fast-channels.sinclairstoryline.com/THENEST/index.m3u8
+#EXTINF:-1 tvg-id="WhiplashCinema.us@SD" group-title="Entretenimiento",Whiplash Cinema (United States)
+https://cdn.whiplash.cc/whiplash-cinema/index.m3u8
+#EXTINF:-1 tvg-id="MaximaTV.ve@SD" group-title="Entretenimiento",Maxima TV (Venezuela)
+https://maximatv.net/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Quantum.sv@HD" group-title="Infantiles",Quantum (El Salvador)
+https://cdn.kift.live/live/quantumtvla/index.m3u8
+#EXTINF:-1 tvg-id="ETV2.ee@SD" group-title="Infantiles",ETV 2 (Estonia)
+https://sb.err.ee/live/etv2.m3u8
+#EXTINF:-1 tvg-id="KiKA.de@SD" group-title="Infantiles",KiKA (Germany)
+https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
+#EXTINF:-1 tvg-id="RiC.de@SD" group-title="Infantiles",RiC (Germany)
+https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8
+#EXTINF:-1 tvg-id="ZBCartoon.in@HD" group-title="Infantiles",ZB Cartoon (India)
+https://server.zillarbarta.com/zbcatun/video.m3u8
+#EXTINF:-1 tvg-id="Balastan.kg@SD" group-title="Infantiles",Balastan (Kyrgyzstan)
+https://stream.utrk.kg/tv/balastan/playlist.m3u8
+#EXTINF:-1 tvg-id="ANTENNAAnime.ru@HD" group-title="Infantiles",ANTENNA Anime (Russia)
+https://live.antenna-tv.com/anime/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNACartoons.ru@HD" group-title="Infantiles",ANTENNA Cartoons (Russia)
+https://live.antenna-tv.com/multfilmy/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAKids.ru@HD" group-title="Infantiles",ANTENNA Kids (Russia)
+https://live.antenna-tv.com/detskoe/index.m3u8
+#EXTINF:-1 tvg-id="EBSKids.kr@SD" group-title="Infantiles",EBS Kids (South Korea)
+https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="ClanInternacional.es@SD" group-title="Infantiles",Clan Internacional (Spain)
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/clan_int_main_1080.m3u8
+#EXTINF:-1 tvg-id="TRTCocuk.tr@SD" group-title="Infantiles",TRT Çocuk (Turkiye)
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="CartoonCartoons.us@SD" group-title="Infantiles",Cartoon Cartoons (United States)
+https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="PBSKids.us@SD" group-title="Infantiles",PBS Kids (United States)
+https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
+#EXTINF:-1 tvg-id="PBSKidsAlaska.us@SD" group-title="Infantiles",PBS Kids Alaska (United States)
+https://livestream.pbskids.org/out/v1/94b88ad58fc14f84a9382341f1c00b82/akst.m3u8
+#EXTINF:-1 tvg-id="PBSKidsHawaii.us@SD" group-title="Infantiles",PBS Kids Hawaii (United States)
+https://livestream.pbskids.org/out/v1/aa31792fee094b24b09045483f04d150/hast.m3u8
+#EXTINF:-1 tvg-id="PBSKidsMountain.us@SD" group-title="Infantiles",PBS Kids Mountain (United States)
+https://livestream.pbskids.org/out/v1/3fe3030a2c8045a3932f4289d9eba3e6/mst.m3u8
+#EXTINF:-1 tvg-id="PBSKidsPacific.us@SD" group-title="Infantiles",PBS Kids Pacific (United States)
+https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8
+#EXTINF:-1 tvg-id="FieriTv.al@HD" group-title="País: Albania",Fieri Tv (Albania)
+https://live.fieritv.com/hls/fieritv/index.m3u8
+#EXTINF:-1 tvg-id="News24.al@SD" group-title="País: Albania",News 24 (Albania)
+https://tv.balkanweb.com/news24/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="PointeTV.ag@SD" group-title="País: Antigua and Barbuda",Pointe TV (Antigua and Barbuda)
+https://tv.pointville.ag/hls/mystream.m3u8
+#EXTINF:-1 tvg-id="Canal3Arroyito.ar@SD" group-title="País: Argentina",Canal 3 Arroyito (Argentina)
+https://envivo.cespalarroyito.coop/live/Canal3Arroyito.m3u8
+#EXTINF:-1 tvg-id="ItelTVCanal2.ar@SD" group-title="País: Argentina",Itel TV Canal 2 (Argentina)
+https://proxystream.iteltv.com.ar/output/iteltv/playlist.m3u8
+#EXTINF:-1 tvg-id="MercurioNoticias.ar@SD" group-title="País: Argentina",Mercurio Noticias (Argentina)
+https://videostream.shockmedia.com.ar/hls/mercuriotv/mercuriotv.m3u8
+#EXTINF:-1 tvg-id="T5Satelital.ar@SD" group-title="País: Argentina",T5 Satelital (Argentina)
+https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8
+#EXTINF:-1 tvg-id="ABCNews.au@Sydney" group-title="País: Australia",ABC News (Australia) (Australia)
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+#EXTINF:-1 tvg-id="FS1Salzburg.at@SD" group-title="País: Austria",FS1 Salzburg (Austria)
+https://stream.fs1.tv/hls/webstream.m3u8
+#EXTINF:-1 tvg-id="Matele.be@SD" group-title="País: Belgium",Matele (Belgium)
+https://live.matele.be/hls/live.m3u8
+#EXTINF:-1 tvg-id="BeninWebTV.bj@SD" group-title="País: Benin",Benin Web TV (Benin)
+https://stream.beninwebtv.bj/2/live/stream.m3u8
+#EXTINF:-1 tvg-id="DaabaaruTV.bj@SD" group-title="País: Benin",Daabaaru TV (Benin)
+https://tv.daabaaru.bj/hls/live.m3u8
+#EXTINF:-1 tvg-id="DigitalChannel.bj@SD" group-title="País: Benin",Digital Channel (Benin)
+https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8
+#EXTINF:-1 tvg-id="ICONETV.bj@SD" group-title="País: Benin",ICONE TV (Benin)
+https://lecteur.iconetv.bj/hls/live/streamafrika.m3u8
+#EXTINF:-1 tvg-id="CTV.bo@SD" group-title="País: Bolivia",CTV (Bolivia)
+https://streaming.ctvbolivia.com/app/ctv/ts:master.m3u8
+#EXTINF:-1 tvg-id="NosTVBonaire2.bq@SD" group-title="País: Bonaire",NosTV Bonaire 2 (Bonaire)
+https://stream2.nostvbonaire.com/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="RTRSplus.ba@SD" group-title="País: Bosnia and Herzegovina",RTRS plus (Bosnia and Herzegovina)
+https://pluslive.rtrs.tv/plus/plus/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalUOL.br@SD" group-title="País: Brazil",Canal UOL (Brazil)
+https://video24.mais.uol.com.br/live/6146.m3u8
+#EXTINF:-1 tvg-id="TVBrasil.br@SD" group-title="País: Brazil",TV Brasil (Brazil)
+https://tvbrasil-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="TVCultura.br@SD" group-title="País: Brazil",TV Cultura (Brazil)
+https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
+#EXTINF:-1 tvg-id="TVLatinaSat.br@HD" group-title="País: Brazil",TVLatinaSat (Brazil)
+https://www.latinasat.com.br/hls/live/stream/index.m3u8
+#EXTINF:-1 tvg-id="TVSpravedlivaBulgariya.bg@SD" group-title="País: Bulgaria",TV Spravedliva Bulgariya (Bulgaria)
+https://tv.tvsb.bg/112.m3u8
+#EXTINF:-1 tvg-id="RTNBTV.bi@SD" group-title="País: Burundi",RTNB TV (Burundi)
+https://tv1-stream.rtnb.bi/hls/master.m3u8
+#EXTINF:-1 tvg-id="MSJTV.kh@SD" group-title="País: Cambodia",MSJ TV (Cambodia)
+https://live.msjtv.com/live/streams/playlist.m3u8
+#EXTINF:-1 tvg-id="CityNewsCalgary.ca@SD" group-title="País: Canada",CityNews Calgary (Canada)
+https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
+#EXTINF:-1 tvg-id="CityNewsEdmonton.ca@SD" group-title="País: Canada",CityNews Edmonton (Canada)
+https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/Video-2Mbps.m3u8
+#EXTINF:-1 tvg-id="CityNewsToronto.ca@SD" group-title="País: Canada",CityNews Toronto (Canada)
+https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8
+#EXTINF:-1 tvg-id="CityNewsVancouver.ca@SD" group-title="País: Canada",CityNews Vancouver (Canada)
+https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8
+#EXTINF:-1 tvg-id="HamdardTV.ca@SD" group-title="País: Canada",Hamdard TV (Canada)
+https://tv.hamdardtv.com/hamdard/index.m3u8
+#EXTINF:-1 tvg-id="OsornoTV.cl@SD" group-title="País: Chile",Osorno TV (Chile)
+https://envivo.osornotv.cl/memfs/cb5800be-330b-40c9-8519-af788c7e29eb.m3u8
+#EXTINF:-1 tvg-id="TVSenado.cl@SD" group-title="País: Chile",TV Senado (Chile)
+https://janus-tv-ply.senado.cl/playlist/playlist.m3u8
+#EXTINF:-1 tvg-id="BaichengTV.cn@SD" group-title="País: China",Baicheng TV (China)
+https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
+#EXTINF:-1 tvg-id="CCTVPlus2.cn@SD" group-title="País: China",CCTV+ 2 (China)
+https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="CGTN.cn@SD" group-title="País: China",CGTN (China)
+https://english-livebkali.cgtn.com/live/encgtn.m3u8
+#EXTINF:-1 tvg-id="CGTNArabic.cn@SD" group-title="País: China",CGTN Arabic (China)
+https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
+#EXTINF:-1 tvg-id="CGTNFrench.cn@SD" group-title="País: China",CGTN French (China)
+https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
+#EXTINF:-1 tvg-id="CGTNRussian.cn@SD" group-title="País: China",CGTN Russian (China)
+https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
+#EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" group-title="País: China",CGTN Spanish (China)
+https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
+#EXTINF:-1 tvg-id="DongguanComprehensiveNewsChannel.cn@SD" group-title="País: China",Dongguan Comprehensive News Channel (China)
+https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
+#EXTINF:-1 tvg-id="GuangzhouTV.cn@SD" group-title="País: China",Guangzhou TV (China)
+https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
+#EXTINF:-1 tvg-id="GuizhouTV.cn@SD" group-title="País: China",Guizhou TV (China)
+https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
+#EXTINF:-1 tvg-id="JiangsuPublicNewsChannel.cn@SD" group-title="País: China",Jiangsu Public & News Channel (China)
+https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8
+#EXTINF:-1 tvg-id="KaluTV.co@SD" group-title="País: Colombia",Kalu TV (Colombia)
+https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8
+#EXTINF:-1 tvg-id="Momento24.co@SD" group-title="País: Colombia",Momento24 (Colombia)
+https://backupmaxmedia.hvmultiplay.com/hls/stream2/momento24.m3u8
+#EXTINF:-1 tvg-id="SigmaTV.cy@SD" group-title="País: Cyprus",Sigma TV (Cyprus)
+https://sl2.sigmatv.com/hls/live.m3u8
+#EXTINF:-1 tvg-id="ElektrikaTV.cz@SD" group-title="País: Czech Republic",Elektrika TV (Czech Republic)
+https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="JC1.cz@SD" group-title="País: Czech Republic",JC1 (Czech Republic)
+https://stream.jc1.cz/hls/jc1.m3u8
+#EXTINF:-1 tvg-id="CanaldelSol.do@SD" group-title="País: Dominican Republic",Canal del Sol (Dominican Republic)
+https://stream.canaldelsol.com/sol26/live_1080.m3u8
+#EXTINF:-1 tvg-id="ElSeis6.do@SD" group-title="País: Dominican Republic",El Seis 6 (Dominican Republic)
+https://stream.elseis.do/canal6/live_1080.m3u8
+#EXTINF:-1 tvg-id="LarivisionTV.do@HD" group-title="País: Dominican Republic",Larivision TV (Dominican Republic)
+https://live.larivision.net/livelan/live.m3u8
+#EXTINF:-1 tvg-id="LunaTVCanal53.do@SD" group-title="País: Dominican Republic",Luna TV Canal 53 (Dominican Republic)
+https://stream.lunatv.do/hls/prueba.m3u8
+#EXTINF:-1 tvg-id="Sonovision.ec@SD" group-title="País: Ecuador",Sonovision (Ecuador)
+https://tv.miasonovision.ec/sonovision/index.m3u8
+#EXTINF:-1 tvg-id="ETV.ee@SD" group-title="País: Estonia",ETV (Estonia)
+https://sb.err.ee/live/etv.m3u8
+#EXTINF:-1 group-title="País: Faroe Islands",KVF Sjónvarp (Faroe Islands)
+https://w-live-edge1.kringvarp.fo/uttanlands/_definst_/smil:uttanlands.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="NarTV.fi@SD" group-title="País: Finland",Nar-TV (Finland)
+https://streaming.nartv.fi/live/ngrp:NAR_TV.stream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="AfricanewsEnglish.fr@SD" group-title="País: France",Africanews English (France)
+https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
+#EXTINF:-1 tvg-id="AfricanewsFrench.fr@SD" group-title="País: France",Africanews Français (France)
+https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8
+#EXTINF:-1 tvg-id="EuronewsGerman.fr@SD" group-title="País: France",Euronews Deutsch (France)
+https://cdn-euronews.akamaized.net/live/eds/euronews-de/25027/index.m3u8
+#EXTINF:-1 tvg-id="EuronewsEnglish.fr@SD" group-title="País: France",Euronews English (France)
+https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
+#EXTINF:-1 tvg-id="EuronewsSpanish.fr@SD" group-title="País: France",Euronews Español (France)
+https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
+#EXTINF:-1 tvg-id="EuronewsFrench.fr@SD" group-title="País: France",Euronews Français (France)
+https://cdn-euronews.akamaized.net/live/eds/euronews-fr/25026/index.m3u8
+#EXTINF:-1 tvg-id="EuronewsItalian.fr@SD" group-title="País: France",Euronews Italiano (France)
+https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/index.m3u8
+#EXTINF:-1 tvg-id="EuronewsHungarian.fr@SD" group-title="País: France",Euronews Magyar (France)
+https://cdn-euronews.akamaized.net/live/eds/euronews-hu/25075/index.m3u8
+#EXTINF:-1 tvg-id="EuronewsPortuguese.fr@SD" group-title="País: France",Euronews Português (France)
+https://cdn-euronews.akamaized.net/live/eds/euronews-pt/25040/index.m3u8
+#EXTINF:-1 tvg-id="EuronewsRussian.fr@SD" group-title="País: France",Euronews Russian (France)
+https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
+#EXTINF:-1 tvg-id="EuronewsGreek.fr@SD" group-title="País: France",Euronews Ελληνικά (France)
+https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8
+#EXTINF:-1 tvg-id="France24.fr@Arabic" group-title="País: France",France 24 Arabic (France)
+https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="France24.fr@English" group-title="País: France",France 24 English (France)
+https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="France24.fr@Spanish" group-title="País: France",France 24 Español (France)
+https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="France24.fr@French" group-title="País: France",France 24 Français (France)
+https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="LeFigaroTVIledeFrance.fr@SD" group-title="País: France",Le Figaro TV Ile-de-France (France)
+https://static.lefigaro.fr/secom/tnt.m3u8
+#EXTINF:-1 tvg-id="PalitraNews.ge@SD" group-title="País: Georgia",Palitra News (Georgia)
+https://live.palitranews.ge/hls/palitratv/index.m3u8
+#EXTINF:-1 tvg-id="RioniTV2.ge@SD" group-title="País: Georgia",Rioni TV 2 (Georgia)
+https://video.rionitv.com/hls/live2/rioni2.m3u8
+#EXTINF:-1 tvg-id="DW.de@Arabic" group-title="País: Germany",DW Arabic (Germany)
+https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
+#EXTINF:-1 tvg-id="DW.de@English" group-title="País: Germany",DW English (Germany)
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+#EXTINF:-1 tvg-id="DW.de@Espanol" group-title="País: Germany",DW Español (Germany)
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
+#EXTINF:-1 group-title="País: Germany",NDR Fernsehen Mecklenburg-Vorpommern (Germany)
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8
+#EXTINF:-1 group-title="País: Germany",NDR Fernsehen Niedersachsen (Germany)
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
+#EXTINF:-1 group-title="País: Germany",NDR Fernsehen Schleswig-Holstein (Germany)
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8
+#EXTINF:-1 group-title="País: Germany",NordTV24 (Germany)
+https://live.nordtv24.eu/live_ntv24_b08e4fc321864e90/index.m3u8
+#EXTINF:-1 tvg-id="OKKiel.de@SD" group-title="País: Germany",OK Kiel (Germany)
+https://live-cdn.oksh.de/play/hls/kieltv/index.m3u8
+#EXTINF:-1 tvg-id="tagesschau24.de@SD" group-title="País: Germany",tagesschau24 (Germany)
+https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
+#EXTINF:-1 group-title="País: Germany",WDR Fernsehen (Germany)
+https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/index.m3u8
+#EXTINF:-1 tvg-id="YOLTV.de@SD" group-title="País: Germany",YOL TV (Germany)
+https://live.yoltv.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="IonianTV.gr@SD" group-title="País: Greece",Ionian TV (Greece)
+https://stream.ioniantv.gr/ionian/live_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="MTVGuyana.gy@SD" group-title="País: Guyana",MTV Guyana (Guyana)
+https://stream.mtvgy.com/mtvguyana/index.fmp4.m3u8
+#EXTINF:-1 tvg-id="ICNDigital.hn@SD" group-title="País: Honduras",ICN Digital (Honduras)
+https://streaming.icndigital.com/live_output/icn_live_stream_1.m3u8
+#EXTINF:-1 tvg-id="LencaTV.hn@SD" group-title="País: Honduras",Lenca TV (Honduras)
+https://lencatelevision.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Teleceiba.hn@SD" group-title="País: Honduras",Teleceiba (Honduras)
+https://teleceiba.com/stream/tlcb720.m3u8
+#EXTINF:-1 tvg-id="CityTV.hu@SD" group-title="País: Hungary",City TV (Hungary)
+https://citytv.hu/playlist.m3u8
+#EXTINF:-1 tvg-id="MoraNetTV.hu@SD" group-title="País: Hungary",Mora-Net TV (Hungary)
+https://stream.moranettv.hu/live/index.m3u8
+#EXTINF:-1 tvg-id="Visir.is@SD" group-title="País: Iceland",Visir (Iceland)
+https://live.visir.is/hls-live/visir.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AajTak.in@SD" group-title="País: India",Aaj Tak (India)
+https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_404p/chunks.m3u8
+#EXTINF:-1 tvg-id="ChardiklaTimeTV.in@SD" group-title="País: India",Chardikla Time TV (India)
+https://chardiklatimetv.akamaized.net/chardiklatimetv/master.m3u8
+#EXTINF:-1 tvg-id="IBC24.in@SD" group-title="País: India",IBC 24 (India)
+https://ott-prasar.ibc24.in/livestream.m3u8
+#EXTINF:-1 tvg-id="IndiaToday.in@SD" group-title="País: India",India Today (India)
+https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
+#EXTINF:-1 tvg-id="IndiaTV.in@SD" group-title="País: India",India TV (India)
+https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index.m3u8
+#EXTINF:-1 tvg-id="NDTV24x7.in@SD" group-title="País: India",NDTV 24x7 (India)
+https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
+#EXTINF:-1 tvg-id="NDTVProfit.in@SD" group-title="País: India",NDTV Profit (India)
+https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/master_1.m3u8
+#EXTINF:-1 tvg-id="PragNews.in@SD" group-title="País: India",Prag News (India)
+https://hls.pragnews.com/master.m3u8
+#EXTINF:-1 tvg-id="ThendralTV.in@SD" group-title="País: India",Thendral TV (India)
+https://hls.thendraltv.in/thendraltv_1210b43d/index.m3u8
+#EXTINF:-1 tvg-id="WayanadVision.in@SD" group-title="País: India",Wayanad Vision (India)
+https://online.wayanadvision.in/hls/wayanadvision.m3u8
+#EXTINF:-1 tvg-id="TVRI.id@HD" group-title="País: Indonesia",TVRI Nasional (Indonesia)
+https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8
+#EXTINF:-1 tvg-id="AlawlaTV.iq@SD" group-title="País: Iraq",Alawla TV (Iraq)
+https://live.alawla.tv/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Channel8.iq@SD" group-title="País: Iraq",Channel8 (Iraq)
+https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
+#EXTINF:-1 tvg-id="RudawTV.iq@SD" group-title="País: Iraq",Rudaw TV (Iraq)
+https://live.rudaw.net/hls/rudaw-tv/master.m3u8
+#EXTINF:-1 tvg-id="SamarraTV.iq@SD" group-title="País: Iraq",Samarra TV (Iraq)
+https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="ShamsTV.iq@SD" group-title="País: Iraq",Shams TV (Iraq)
+https://stream.shams.tv/hls/stream.m3u8
+#EXTINF:-1 tvg-id="RaiNews24.it@SD" group-title="País: Italy",Rai News 24 (Italy)
+https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
+#EXTINF:-1 tvg-id="TeleMia.it@SD" group-title="País: Italy",TeleMia (Italy)
+https://playerssl.telemia.tv/fileadmin/hls/TelemiaHD/telemia85_mediachunks.m3u8
+#EXTINF:-1 tvg-id="TeleMiaExtra.it@SD" group-title="País: Italy",TeleMia Extra (Italy)
+https://playerssl.telemia.tv/fileadmin/hls/TelemiaExtra/telemiaextra_mediachunks.m3u8
+#EXTINF:-1 tvg-id="Teleromagna.it@SD" group-title="País: Italy",Teleromagna (Italy)
+https://livetr.teleromagna.it/teleromagna/live/playlist.m3u8
+#EXTINF:-1 tvg-id="7Info.ci@SD" group-title="País: Ivory Coast",7 Info (Ivory Coast)
+https://stream.7info.net/live/7info/index.m3u8
+#EXTINF:-1 tvg-id="Ulytau.kz@SD" group-title="País: Kazakhstan",Ulytau (Kazakhstan)
+https://ulytau.tv/hls/master.m3u8
+#EXTINF:-1 tvg-id="KamemeTV.ke@SD" group-title="País: Kenya",Kameme TV (Kenya)
+https://kamemetv.co.ke/hls/ktv.m3u8
+#EXTINF:-1 tvg-id="PPPTV.ke@SD" group-title="País: Kenya",PPP TV (Kenya)
+https://video.pppfan.com/hls/master.m3u8
+#EXTINF:-1 tvg-id="UTRK.kg@SD" group-title="País: Kyrgyzstan",UTRK (Kyrgyzstan)
+https://stream.utrk.kg/tv/utrk2026/playlist.m3u8
+#EXTINF:-1 tvg-id="PalestineAlYawm.lb@SD" group-title="País: Lebanon",Palestine Al Yawm (Lebanon)
+https://live.paltodaytv.com/paltv/live/playlist_sfm4s.m3u8
+#EXTINF:-1 tvg-id="LRTLituanica.lt@SD" group-title="País: Lithuania",LRT Lituanica (Lithuania)
+https://stream-live.lrt.lt/lituanica/master.m3u8
+#EXTINF:-1 tvg-id="LRTRadijas.lt@SD" group-title="País: Lithuania",LRT Radijas (Lithuania)
+https://stream-live.lrt.lt/radijas/master.m3u8
+#EXTINF:-1 tvg-id="ZitataTV.mq@SD" group-title="País: Martinique",Zitata TV (Martinique)
+https://live.zitata.tv/direct-hls/playlist.m3u8
+#EXTINF:-1 tvg-id="Moldova1.md@SD" group-title="País: Moldova",Moldova 1 (Moldova)
+https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5cac7ca/master.m3u8
+#EXTINF:-1 tvg-id="Moldova2.md@SD" group-title="País: Moldova",Moldova 2 (Moldova)
+https://v0.trm.md/static/streaming-playlists/hls/d5fafab0-9c37-4746-9e7a-b2d6c0427015/master.m3u8
+#EXTINF:-1 tvg-id="MoldovaTV.md@SD" group-title="País: Moldova",Moldova TV (Moldova)
+https://moldovatv.ro/live-tv/live.m3u8
+#EXTINF:-1 tvg-id="TVRMoldova.md" group-title="País: Moldova",TVR Moldova (Moldova)
+https://tvr-moldova.lg.mncdn.com/tvrmoldova/smil:tvrmoldova.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="UNUTV.md@SD" group-title="País: Moldova",UNU TV (Moldova)
+https://live.unutv.md/hls/unutv/index.m3u8
+#EXTINF:-1 tvg-id="VoceaBasarabieiTV.md@SD" group-title="País: Moldova",Vocea Basarabiei TV (Moldova)
+https://media.voceabasarabiei.md/vocea/bitrate_1080p.m3u8
+#EXTINF:-1 tvg-id="MonacoInfo.mc@SD" group-title="País: Monaco",Monaco Info (Monaco)
+https://webtv.monacoinfo.com/live/prod/index.m3u8
+#EXTINF:-1 tvg-id="MNB.mn@SD" group-title="País: Mongolia",MNB (Mongolia)
+https://live.mnb.mn/hls/mnb.stream.m3u8
+#EXTINF:-1 tvg-id="MNBMongoliinMedee.mn@SD" group-title="País: Mongolia",MNB Mongoliin Medee (Mongolia)
+https://live.mnb.mn/hls/mn2.stream.m3u8
+#EXTINF:-1 tvg-id="MNBWorld.mn@SD" group-title="País: Mongolia",MNB World (Mongolia)
+https://live.mnb.mn/hls/mnb_world.stream.m3u8
+#EXTINF:-1 tvg-id="TVCGMNE.me" group-title="País: Montenegro",TVCG MNE (Montenegro)
+https://rtcg-live-open.morescreens.com/RTCG_1_004/playlist.m3u8
+#EXTINF:-1 tvg-id="TVM.mz@SD" group-title="País: Mozambique",TVM (Mozambique)
+https://stream.tvm.co.mz/hls/tvm/playlist.m3u8
+#EXTINF:-1 tvg-id="TVMInternacional.mz@SD" group-title="País: Mozambique",TVM Internacional (Mozambique)
+https://stream.tvm.co.mz/hls/tvmi/playlist.m3u8
+#EXTINF:-1 tvg-id="DVBTV.mm@SD" group-title="País: Myanmar",DVB TV (Myanmar)
+https://live-stream.dvb.no/hls/stream_src/index.m3u8
+#EXTINF:-1 tvg-id="A1TV.nl@SD" group-title="País: Netherlands",A1 TV (Netherlands)
+https://stream.a1mediagroep.nl/hls/a1tv.m3u8
+#EXTINF:-1 tvg-id="Radio350.nl@SD" group-title="País: Netherlands",Radio 350 (Netherlands)
+https://stream.radio350.nl/hls/radio350.m3u8
+#EXTINF:-1 tvg-id="RTVDrenthe.nl@SD" group-title="País: Netherlands",RTV Drenthe (Netherlands)
+https://cdn.rtvdrenthe.nl/live/rtvdrenthe/tv/index.m3u8
+#EXTINF:-1 tvg-id="RTVNoord.nl" group-title="País: Netherlands",RTV Noord (Netherlands)
+https://media.rtvnoord.nl/live/rtvnoord/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TVRain.nl@SD" group-title="País: Netherlands",TV Rain (Netherlands)
+https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
+#EXTINF:-1 tvg-id="WairarapaTV.nz@SD" group-title="País: New Zealand",Wairarapa TV (New Zealand)
+https://stream.wairarapatv.co.nz/Broadband_High/playlist.m3u8
+#EXTINF:-1 tvg-id="FortisTV.ng@SD" group-title="País: Nigeria",Fortis TV (Nigeria)
+https://stream.fortistv.com/hls/fortis-news/index.m3u8
+#EXTINF:-1 tvg-id="GalaxyTV.ng@SD" group-title="País: Nigeria",Galaxy TV (Nigeria)
+https://www.galaxytvonline.com/hls/flip/master.m3u8
+#EXTINF:-1 tvg-id="Kanal8.mk@HD" group-title="País: North Macedonia",Kanal 8 (North Macedonia)
+https://tv.kanal8.mk/live/kanal8.m3u8
+#EXTINF:-1 tvg-id="NasaTV.mk@SD" group-title="País: North Macedonia",Nasa TV (North Macedonia)
+https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
+#EXTINF:-1 tvg-id="DunyaNews.pk@SD" group-title="País: Pakistan",Dunya News (Pakistan)
+https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
+#EXTINF:-1 tvg-id="ParaguayTV.py@SD" group-title="País: Paraguay",Paraguay TV (Paraguay)
+https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8
+#EXTINF:-1 tvg-id="AmericaInternacional.pe@SD" group-title="País: Peru",America Internacional (Peru)
+https://api-ott.americatv.com.pe/loggingmediaurlpassthrough/a.m3u8?ads.gdpr=0&ap=1&app_name=Whale+TV%2B&app_store=Browser&brand_name=&cb=&content_categories=IAB19-29%2CIAB12&content_custom_1_param=OTTera&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&content_episode=&content_genre=News&content_id=&content_livestream=1&content_producer_name=OTTera_AmericaTV_AmericaTelevision&content_season=&content_series=&content_title=&coppa=0&device_make=&device_model=&did=&dnt=&dur=&gdpr=1&gdpr_consent=&h=&ic=IAB1&id=10&ip=&language=&lmt=&max_dur=30&min_dur=5&mute=0&partner=whaletv&placement=1&rating=12%2B&skip=0&tag_id=139913&tv_language=&tv_model=&tv_vendor=&ua=&url=&us_privacy=1YNN&version=12&w=&wtv_channel_id=0470
+#EXTINF:-1 tvg-id="ECOTelevision.pe@SD" group-title="País: Peru",ECO Television (Peru)
+https://stream.ecoperu.tv/ECOTV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="HuachoPeruTV.pe@SD" group-title="País: Peru",Huacho Peru TV (Peru)
+https://tv.huachotv.com/stream.m3u8
+#EXTINF:-1 tvg-id="LaTremendaTV.pe@TDT62" group-title="País: Peru",La Tremenda TV (Peru)
+https://iptv.latremenda.pe/LaTremendaTv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="MilenialTV.pe@SD" group-title="País: Peru",Milenial TV (Peru)
+https://www.milenial.news/salida/milenial.m3u8
+#EXTINF:-1 tvg-id="ONDADIGITAL.pe@SD" group-title="País: Peru",ONDA DIGITAL (Peru)
+https://tv.ondadigital.pe/ondadigital/index.m3u8
+#EXTINF:-1 tvg-id="Trivu.pe@SD" group-title="País: Peru",Trivu (Peru)
+https://stream2.trivutv.com/memfs/1bc8358a-665e-4bc1-a580-e4fcb54b5103.m3u8
+#EXTINF:-1 tvg-id="Euronews.pl@FAST" group-title="País: Poland",Euronews (Poland)
+https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
+#EXTINF:-1 tvg-id="TelewizjaImperium.pl@SD" group-title="País: Poland",Telewizja Imperium (Poland)
+https://str10.imperiummedia.pl/TVIMPERIUM/index.m3u8
+#EXTINF:-1 tvg-id="TVKStella.pl@SD" group-title="País: Poland",TVK Stella (Poland)
+https://stream.tvkstella.pl/stella/stella.m3u8
+#EXTINF:-1 tvg-id="AlJazeera.qa@Arabic" group-title="País: Qatar",Al Jazeera Arabic (Qatar)
+https://live-hls-web-aja.getaj.net/AJA/index.m3u8
+#EXTINF:-1 tvg-id="AlJazeera.qa@English" group-title="País: Qatar",Al Jazeera English (Qatar)
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-id="AlJazeeraMubasher.qa@SD" group-title="País: Qatar",Al Jazeera Mubasher (Qatar)
+https://live-hls-web-ajm.getaj.net/AJM/index.m3u8
+#EXTINF:-1 tvg-id="QatarTelevision.qa@SD" group-title="País: Qatar",Qatar Television (Qatar)
+https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8
+#EXTINF:-1 tvg-id="QatarTelevision2.qa" group-title="País: Qatar",Qatar Television 2 (Qatar)
+https://qatartv.akamaized.net/hls/live/20000611/qtv2/master.m3u8
+#EXTINF:-1 tvg-id="BanatTV.ro@SD" group-title="País: Romania",Banat TV (Romania)
+https://www.btv.ro/hls/banat-tv.m3u8
+#EXTINF:-1 tvg-id="DottoTV.ro@SD" group-title="País: Romania",Dotto TV (Romania)
+https://live.dottotv.ro/index.m3u8
+#EXTINF:-1 tvg-id="Hunedoara1.ro@SD" group-title="País: Romania",Hunedoara 1 (Romania)
+https://netstreaming.eu/hd1.m3u8
+#EXTINF:-1 tvg-id="IntermediaTV.ro@SD" group-title="País: Romania",Intermedia TV (Romania)
+https://live.intermediatv.ro/ram/playlist.m3u8
+#EXTINF:-1 tvg-id="NasulTV.ro@SD" group-title="País: Romania",Nasul TV (Romania)
+https://live.nasul.tv/live/stream.m3u8
+#EXTINF:-1 tvg-id="RealitateaPlus.ro@SD" group-title="País: Romania",Realitatea Plus (Romania)
+https://stream.realitatea.net/realitatea/plus_md/ts:playlist.m3u8
+#EXTINF:-1 tvg-id="SensTV.ro@SD" group-title="País: Romania",Sens TV (Romania)
+https://live.senstv.ro/live/senstv_1080p/chunklist.m3u8
+#EXTINF:-1 tvg-id="Tele7ABCHD.ro@SD" group-title="País: Romania",Tele7ABC HD (Romania)
+https://live.tele7abc.ro/hls/stream/index.m3u8
+#EXTINF:-1 tvg-id="TVR1.ro" group-title="País: Romania",TVR 1 (Romania)
+https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVR2.ro" group-title="País: Romania",TVR 2 (Romania)
+https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVR3.ro" group-title="País: Romania",TVR 3 (Romania)
+https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVRCluj.ro" group-title="País: Romania",TVR Cluj (Romania)
+https://tvr-cluj.lg.mncdn.com/tvrcluj/smil:tvrcluj.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVRCraiova.ro" group-title="País: Romania",TVR Craiova (Romania)
+https://tvr-craiova.lg.mncdn.com/tvrcraiova/smil:tvrcraiova.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVRInfo.ro" group-title="País: Romania",TVR Info (Romania)
+https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVRInternational.ro" group-title="País: Romania",TVR International (Romania)
+https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVRTimisoara.ro" group-title="País: Romania",TVR Timișoara (Romania)
+https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVRTarguMures.ro" group-title="País: Romania",TVR Târgu-Mureș (Romania)
+https://tvr-tgmures.lg.mncdn.com/tvrtgmures/smil:tvrtgmures.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="86.ru@SD" group-title="País: Russia",86 (Russia)
+https://sitv.ru/hls/s86.m3u8
+#EXTINF:-1 tvg-id="AstrahanRuTV.ru@SD" group-title="País: Russia",Astrahan.Ru TV (Russia)
+https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8
+#EXTINF:-1 tvg-id="GovoritMoskva.ru@SD" group-title="País: Russia",Govorit Moskva (Russia)
+https://video.govoritmoskva.ru/rufm/index.m3u8
+#EXTINF:-1 tvg-id="Istoki.ru@SD" group-title="País: Russia",Istoki (Russia)
+https://istoki.tv/live/stream1/playlist.m3u8
+#EXTINF:-1 tvg-id="RBKTV.ru@SD" group-title="País: Russia",RBK-TV (Russia)
+https://online-video.rbc.ru/spb/rbctv_spb.m3u8
+#EXTINF:-1 tvg-id="SamaraGIS.ru@SD" group-title="País: Russia",Samara-GIS (Russia)
+https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="UniverTV.ru@SD" group-title="País: Russia",Univer TV (Russia)
+https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TV1.rw@SD" group-title="País: Rwanda",TV1 (Rwanda)
+https://live.tv1.rw/index.m3u8
+#EXTINF:-1 tvg-id="316Channel.sa@SD" group-title="País: Saudi Arabia",3.16 Channel (Saudi Arabia)
+https://316hls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AsharqNews.sa@SD" group-title="País: Saudi Arabia",Asharq News (Saudi Arabia)
+https://live-news.asharq.com/asharq.m3u8
+#EXTINF:-1 tvg-id="NovosadskaTV.rs@SD" group-title="País: Serbia",Novosadska TV (Serbia)
+https://live.novosadska.tv/hls/mystream.m3u8
+#EXTINF:-1 tvg-id="RTVNoviPazar.rs@SD" group-title="País: Serbia",RTV Novi Pazar (Serbia)
+https://tv.rtvnp.rs/stream.m3u8
+#EXTINF:-1 tvg-id="TVJefimija.rs@SD" group-title="País: Serbia",TV Jefimija (Serbia)
+https://live.jefimija.eu/hls/stream.m3u8
+#EXTINF:-1 tvg-id="TVPiKanal.rs@SD" group-title="País: Serbia",TV Pi Kanal (Serbia)
+https://stream.pikanal.rs/pikanal/pgm.m3u8
+#EXTINF:-1 tvg-id="TVLux.sk@SD" group-title="País: Slovakia",TV Lux (Slovakia)
+https://stream.tvlux.sk/luxtv/luxtv-livestream/chunklist_w617812057.m3u8
+#EXTINF:-1 tvg-id="ABN.kr@SD" group-title="País: South Korea",ABN (South Korea)
+https://vod2.abn.co.kr/IPHONE/abn.m3u8
+#EXTINF:-1 tvg-id="HLANDTV.kr@SD" group-title="País: South Korea",HLAN-DTV (South Korea)
+https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLCGDTV.kr@SD" group-title="País: South Korea",HLCG-DTV (South Korea)
+https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLCQDTV.kr@SD" group-title="País: South Korea",HLCQ-DTV (South Korea)
+https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="HLDHDTV.kr@SD" group-title="País: South Korea",HLDH-DTV (South Korea)
+https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLDPDTV.kr@SD" group-title="País: South Korea",HLDP-DTV (South Korea)
+https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
+#EXTINF:-1 tvg-id="TBSTV.kr@SD" group-title="País: South Korea",TBS TV (South Korea)
+https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="28KanalaTolosa.es@SD" group-title="País: Spain",28 Kanala Tolosa (Spain)
+https://streaming.28kanala.eus/hls/z.m3u8
+#EXTINF:-1 tvg-id="3CatCameresdeltemps.es@SD" group-title="País: Spain",3Cat Cameres del temps (Spain)
+https://directes-tv-int.3catdirectes.cat/live-content/beauties-hls/master.m3u8
+#EXTINF:-1 tvg-id="3CatInfo.es@SD" group-title="País: Spain",3CatInfo (Spain)
+https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
+#EXTINF:-1 tvg-id="AlcarriaTV.es@SD" group-title="País: Spain",Alcarria TV (Spain)
+https://cls.alcarria.tv/alcarriatv/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="AtlanticoTelevision.es@HD" group-title="País: Spain",Atlantico Television (Spain)
+https://live.atlanticotelevision.com/hls/hi/index.m3u8
+#EXTINF:-1 tvg-id="Canal56Castellon.es@SD" group-title="País: Spain",Canal 56 Castellon (Spain)
+https://videos.canal56.com/directe/stream/index.m3u8
+#EXTINF:-1 tvg-id="ElToroTV.es@SD" group-title="País: Spain",El Toro TV (Spain)
+https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
+#EXTINF:-1 tvg-id="ETB1.es" group-title="País: Spain",ETB1 (Spain)
+https://multimedia.eitb.eus/live-content/etb1hd-hls/master.m3u8
+#EXTINF:-1 tvg-id="ETB2.es" group-title="País: Spain",ETB2 (Spain)
+https://multimedia.eitb.eus/live-content/etb2hd-hls/master.m3u8
+#EXTINF:-1 tvg-id="GoierriIrratiTelebista.es@SD" group-title="País: Spain",Goierri Irrati Telebista (Spain)
+https://streaming.gitb.eus/hls/z.m3u8
+#EXTINF:-1 tvg-id="HuelvaTV.es@SD" group-title="País: Spain",Huelva TV (Spain)
+https://directo.huelvatv.com/memfs/fea7d645-d064-45ca-ae1e-31e4fdde255c.m3u8
+#EXTINF:-1 tvg-id="InteralmeriaTV.es@SD" group-title="País: Spain",Interalmeria TV (Spain)
+https://interalmeria.tv/directo/live.m3u8
+#EXTINF:-1 tvg-id="OcioNewsTV.es@HD" group-title="País: Spain",OcioNews TV (Spain)
+https://stream.ocionews.com/ocionews/index.m3u8
+#EXTINF:-1 tvg-id="TeleElx.es@SD" group-title="País: Spain",Tele Elx (Spain)
+https://tvdirecto.teleelx.es/stream/teleelx.m3u8
+#EXTINF:-1 tvg-id="Telemotril.es@SD" group-title="País: Spain",Telemotril (Spain)
+https://video.telemotril.com/telemotril-channel-1/index.m3u8
+#EXTINF:-1 tvg-id="TVEInternacionalAmerica.es@SD" group-title="País: Spain",TVE Internacional America (Spain)
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_576.m3u8
+#EXTINF:-1 tvg-id="Meteonews.ch@SD" group-title="País: Switzerland",Meteonews (Switzerland)
+https://streaming.meteonews.net/hls/stream.m3u8
+#EXTINF:-1 tvg-id="MCOTHD.th@SD" group-title="País: Thailand",MCOT HD (Thailand)
+https://mcothd-streaming-edge-cdn.mcot.net/tencentmcot/smil:tencentmcot.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="STOUChannel.th@SD" group-title="País: Thailand",STOU Channel (Thailand)
+https://stream1.stou.ac.th/live/stou_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="TopNews.th@SD" group-title="País: Thailand",Top News (Thailand)
+https://live.topnews.co.th/hls/topnews_a_720.m3u8
+#EXTINF:-1 tvg-id="ElyssaTV.tn@HD" group-title="País: Tunisia",Elyssa TV (Tunisia)
+https://tv.elyssatv.com/live/master.m3u8
+#EXTINF:-1 tvg-id="Cine1.tr@SD" group-title="País: Turkiye",Cine 1 (Turkiye)
+https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
+#EXTINF:-1 tvg-id="Ekoturk.tr@SD" group-title="País: Turkiye",Ekoturk (Turkiye)
+https://cdn.ekoturk.net/hls/master.m3u8
+#EXTINF:-1 tvg-id="IlkeTV.tr@HD" group-title="País: Turkiye",Ilke TV (Turkiye)
+https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
+#EXTINF:-1 tvg-id="MojTV.tr@SD" group-title="País: Turkiye",Moj TV (Turkiye)
+https://mojhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="PowerTV.tr@SD" group-title="País: Turkiye",Power TV (Turkiye)
+https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerTurkTV.tr@SD" group-title="País: Turkiye",PowerTurk TV (Turkiye)
+https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TGRTHaber.tr@SD" group-title="País: Turkiye",TGRT Haber (Turkiye)
+https://canli.tgrthaber.com/tgrt.m3u8
+#EXTINF:-1 tvg-id="TRTArabi.tr@SD" group-title="País: Turkiye",TRT Arabi (Turkiye)
+https://tv-trtarabi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTKurdi.tr" group-title="País: Turkiye",TRT Kurdî (Turkiye)
+https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTTurk.tr" group-title="País: Turkiye",TRT Türk (Turkiye)
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TV42.tr@SD" group-title="País: Turkiye",TV 42 (Turkiye)
+https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8
+#EXTINF:-1 tvg-id="ZarokTV.tr@SD" group-title="País: Turkiye",Zarok TV (Turkiye)
+https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
+#EXTINF:-1 tvg-id="BBSTV.ug@SD" group-title="País: Uganda",BBS TV (Uganda)
+https://bbstv.ug/hls/ch01/index.m3u8
+#EXTINF:-1 tvg-id="KBSTV.ug@SD" group-title="País: Uganda",KBS TV (Uganda)
+https://kbstv.co.ug/live/abr/master.m3u8
+#EXTINF:-1 tvg-id="KTV.ug@SD" group-title="País: Uganda",KTV (Uganda)
+https://stream.kingdommediaug.com/ktv/video.m3u8
+#EXTINF:-1 tvg-id="IRT.ua@SD" group-title="País: Ukraine",IRT (Ukraine)
+https://stream.irt.ua/memfs/8fac7cbb-3356-4a03-bb77-4439b727ebd2.m3u8
+#EXTINF:-1 tvg-id="Simon.ua@SD" group-title="País: Ukraine",Simon (Ukraine)
+https://hls.simon.ua/live-HD/live/playlist.m3u8
+#EXTINF:-1 tvg-id="TelekanalRAI.ua@SD" group-title="País: Ukraine",Telekanal RAI (Ukraine)
+https://stream.rai.ua/rai/stream.m3u8
+#EXTINF:-1 tvg-id="Alarabiya.ae@SD" group-title="País: United Arab Emirates",Al Arabiya (United Arab Emirates)
+https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlArabiyaBusiness.ae@SD" group-title="País: United Arab Emirates",Al Arabiya Business (United Arab Emirates)
+https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8
+#EXTINF:-1 group-title="País: United Arab Emirates",Al Hadath (United Arab Emirates)
+https://live.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SkyNewsArabia.ae@SD" group-title="País: United Arab Emirates",Sky News Arabia (United Arab Emirates)
+https://stream.skynewsarabia.com/hls/sna.m3u8
+#EXTINF:-1 tvg-id="AfghanistanInternational.uk@SD" group-title="País: United Kingdom",Afghanistan International (United Kingdom)
+https://hls.afintl.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AnandTV.uk@SD" group-title="País: United Kingdom",Anand TV (United Kingdom)
+https://live-anandtv.anandmedia.net/anandtvapp/anandtv/index.m3u8
+#EXTINF:-1 tvg-id="DunyaNewsUK.uk@SD" group-title="País: United Kingdom",Dunya News UK (United Kingdom)
+https://ukintl.dunyanews.tv/liveuk/ngrp:dunyalive_all/playlist.m3u8
+#EXTINF:-1 tvg-id="IraneFardaTV.uk@SD" group-title="País: United Kingdom",IraneFarda TV (United Kingdom)
+https://iranefardalive.com/stream/live.m3u8
+#EXTINF:-1 tvg-id="30AInvestmentPitch.us@SD" group-title="País: United States",30A Investment Pitch (United States)
+https://30a-tv.com/feeds/xodglobal/30atv.m3u8
+#EXTINF:-1 tvg-id="BloombergTV.us@US" group-title="País: United States",Bloomberg Television (United States)
+https://www.bloomberg.com/media-manifest/streams/us.m3u8
+#EXTINF:-1 tvg-id="FINTECHTV.us@HD" group-title="País: United States",FINTECH.TV (United States)
+https://ftv247iovescdn1.fintech.tv/hls/main.m3u8
+#EXTINF:-1 tvg-id="FoxNewsRadio.us@SD" group-title="País: United States",Fox News Radio (United States)
+https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8
+#EXTINF:-1 tvg-id="FoxWeather.us@SD" group-title="País: United States",Fox Weather (United States)
+https://247wlive.foxweather.com/stream/index.m3u8
+#EXTINF:-1 tvg-id="MTC.us@SD" group-title="País: United States",MTC (United States)
+https://mtchls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="NatickPublicAccessChannel.us@SD" group-title="País: United States",Natick Public Access Channel (United States)
+https://livestream.telvue.com/natickpegasus2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="NationalIranianCongressTV.us@SD" group-title="País: United States",National Iranian Congress TV (United States)
+https://tv.iraniancongress.com/stream/tv.m3u8
+#EXTINF:-1 tvg-id="NTDTV.us@West" group-title="País: United States",NTD TV (United States)
+https://live.ntdtv.com/uwlive990/playlist.m3u8
+#EXTINF:-1 tvg-id="NTDTVAsiaPacific.us@SD" group-title="País: United States",NTD TV Asia-Pacific (United States)
+https://live.ntdtv.com/aplive200/playlist.m3u8
+#EXTINF:-1 tvg-id="NTDTVCanada.us@East" group-title="País: United States",NTD TV Canada (United States)
+https://live.ntdtv.com/mllive860/playlist.m3u8
+#EXTINF:-1 tvg-id="NTDTVChina.us@SD" group-title="País: United States",NTD TV China (United States)
+https://live.ntdtv.com/cnlive900/playlist.m3u8
+#EXTINF:-1 tvg-id="RCTV3.us@SD" group-title="País: United States",RCTV3 (United States)
+https://vod.cityofrc.us/live-6/live/stream-1/live.m3u8
+#EXTINF:-1 tvg-id="SoundViewCommunityMedia.us@SD" group-title="País: United States",Sound View Community Media (United States)
+https://livestream.telvue.com/soundviewcmt2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="WCOT.us@SD" group-title="País: United States",WCOT (United States)
+https://stream.talgov.net/WCOT/smil:WCOT.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Whiplash.us@HD" group-title="País: United States",Whiplash (United States)
+https://cdn.whiplash.cc/whiplash/index.m3u8
+#EXTINF:-1 tvg-id="WhiplashII.us@SD" group-title="País: United States",Whiplash II (United States)
+https://cdn.whiplash.cc/whiplash-2/index.m3u8
+#EXTINF:-1 tvg-id="WindowTV.us@SD" group-title="País: United States",Window TV (United States)
+https://cdn.whiplash.cc/whiplash-windowtv/index.m3u8
+#EXTINF:-1 tvg-id="CanalI.ve@SD" group-title="País: Venezuela",Canal I (Venezuela)
+https://streaming.canal-i.com/canal-i/live/master.m3u8
+#EXTINF:-1 tvg-id="LangSonTV.vn@SD" group-title="País: Vietnam",Lang Son TV (Vietnam)
+https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/playlist.m3u8
+#EXTINF:-1 tvg-id="QPVN.vn@HD" group-title="País: Vietnam",QPVN (Vietnam)
+https://qpvn.vn/live/qpvn/master.m3u8
+#EXTINF:-1 tvg-id="ThaiNguyenTV.vn@SD" group-title="País: Vietnam",Thai Nguyen TV (Vietnam)
+https://streaming.thainguyentv.vn/hls/livestream.m3u8
