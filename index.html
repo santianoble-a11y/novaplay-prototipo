@@ -16,7 +16,7 @@
 <section id="player" class="player hidden"><header><b id="playing-title">Reproductor</b><div class="row"><label class="note" for="quality">Máx. calidad</label><select id="quality"><option value="480">480p</option><option value="720" selected>720p</option><option value="1080">1080p</option></select><button type="button" id="close-player" class="secondary">Cerrar</button></div></header><video id="video" controls playsinline></video><p class="help" id="play-status"></p></section>
 <p class="foot">La clasificación depende de las etiquetas de cada lista. Xtream puede devolver películas y series por separado; M3U suele ser TV en vivo. La lectura de programación EPG/XMLTV y episodios de series queda para la siguiente fase. El reproductor no añade ni quita anuncios insertados en la señal.</p>
 </main>
-<script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
 <script>
 'use strict';
 (()=>{
